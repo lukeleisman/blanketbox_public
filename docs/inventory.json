@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:53:01Z",
+  "updated": "2026-11-29T09:54:40Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -414,11 +414,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 20,
+          "stock": 19,
           "capacity": 23,
-          "fill_pct": 87,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 19:48:18"
+          "stock_updated": "2026-11-28 21:59:23"
         },
         {
           "skuid": "S0B246944E3C2100B",
@@ -534,11 +534,11 @@
           "name": "Starburst Fave Reds",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175355844746183.png",
-          "stock": 9,
+          "stock": 7,
           "capacity": 10,
-          "fill_pct": 90,
+          "fill_pct": 70,
           "stock_warning": 0,
-          "stock_updated": "2026-11-27 14:54:14"
+          "stock_updated": "2026-11-28 22:09:16"
         },
         {
           "skuid": "S0B2BDB1580711003",
@@ -633,8 +633,8 @@
       "machine_name": "333 North Broad Cooler",
       "address": "333 N Broad St, Doylestown, PA 18901",
       "total_skus": 46,
-      "in_stock": 36,
-      "out_of_stock": 10,
+      "in_stock": 35,
+      "out_of_stock": 11,
       "low_stock": 0,
       "products": [
         {
@@ -847,11 +847,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.25,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063790629.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 8,
-          "fill_pct": 75,
+          "fill_pct": 62,
           "stock_warning": 0,
-          "stock_updated": "2026-11-26 10:28:20"
+          "stock_updated": "2026-11-28 22:10:59"
         },
         {
           "skuid": "S0B246944E4141002",
@@ -919,11 +919,11 @@
           "name": "Hint-Peach Raspberry",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177574577282010.png",
-          "stock": 1,
+          "stock": 0,
           "capacity": 1,
-          "fill_pct": 100,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-11-21 20:39:05"
+          "stock_updated": "2026-11-28 23:34:02"
         },
         {
           "skuid": "S0B3052F18C8E1002",
@@ -967,11 +967,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 18,
+          "stock": 17,
           "capacity": 32,
-          "fill_pct": 56,
+          "fill_pct": 53,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 15:56:44"
+          "stock_updated": "2026-11-28 23:34:02"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -1197,9 +1197,9 @@
       "location_name": "4200 Ludlow \u00b7 West Philly",
       "machine_name": "Philly TrueCooler II",
       "address": "4200 Ludlow St, Philadelphia PA, 19104",
-      "total_skus": 56,
-      "in_stock": 45,
-      "out_of_stock": 11,
+      "total_skus": 58,
+      "in_stock": 52,
+      "out_of_stock": 6,
       "low_stock": 0,
       "products": [
         {
@@ -1212,7 +1212,7 @@
           "capacity": 4,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2DD528E0CD100B",
@@ -1224,7 +1224,7 @@
           "capacity": 3,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2EB7FF1C0F1007",
@@ -1232,11 +1232,11 @@
           "name": "Brisk Iced Tea",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176736539400427.png",
-          "stock": 0,
-          "capacity": 0,
-          "fill_pct": null,
+          "stock": 8,
+          "capacity": 8,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B25FC5136E7100C",
@@ -1248,7 +1248,7 @@
           "capacity": 3,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-12 00:18:40"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B26D8C6EAF31008",
@@ -1260,7 +1260,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E5611002",
@@ -1268,11 +1268,11 @@
           "name": "Canada Dry Ginger Ale",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175847239862745.png",
-          "stock": 3,
-          "capacity": 7,
-          "fill_pct": 43,
+          "stock": 6,
+          "capacity": 6,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-27 19:41:52"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2A44D16D23100C",
@@ -1281,10 +1281,10 @@
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176202960060787.png",
           "stock": 4,
-          "capacity": 5,
-          "fill_pct": 80,
+          "capacity": 4,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-23 02:47:21"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B261B96B2F51000",
@@ -1292,11 +1292,11 @@
           "name": "Celsius Kiwi Guava 12oz",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172972402022138.png",
-          "stock": 5,
-          "capacity": 6,
-          "fill_pct": 83,
+          "stock": 4,
+          "capacity": 4,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-22 13:20:40"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E5841006",
@@ -1305,10 +1305,10 @@
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176852826423823.png",
           "stock": 6,
-          "capacity": 7,
-          "fill_pct": 86,
+          "capacity": 6,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 13:35:43"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2C6BE9F76D100A",
@@ -1316,11 +1316,11 @@
           "name": "Cheez-It 1.5 oz",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17700948562425.png",
-          "stock": 0,
-          "capacity": 9,
-          "fill_pct": 0,
+          "stock": 7,
+          "capacity": 7,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-27 10:08:29"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E6431007",
@@ -1328,11 +1328,11 @@
           "name": "Clif Bar Crunchy Peanut Butter",
           "price": 2.6,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/mergoods/168874317706623.jpeg",
-          "stock": 6,
-          "capacity": 6,
+          "stock": 7,
+          "capacity": 7,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-19 01:52:24"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944DEAE1000",
@@ -1340,11 +1340,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": -3,
-          "capacity": 3,
-          "fill_pct": -100,
+          "stock": 13,
+          "capacity": 13,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 17:34:40"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2BAC924065100B",
@@ -1353,10 +1353,10 @@
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176642324576087.png",
           "stock": 4,
-          "capacity": 5,
-          "fill_pct": 80,
+          "capacity": 4,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-23 02:47:21"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -1364,11 +1364,11 @@
           "name": "Deer park water",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172866323536019.png",
-          "stock": 14,
-          "capacity": 16,
-          "fill_pct": 88,
+          "stock": 15,
+          "capacity": 15,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-23 04:13:29"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E3EC1003",
@@ -1376,11 +1376,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173634873565999.png",
-          "stock": 1,
+          "stock": 7,
           "capacity": 7,
-          "fill_pct": 14,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-27 11:04:10"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -1392,7 +1392,7 @@
           "capacity": 3,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944DFD21006",
@@ -1404,7 +1404,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B3052F2BFF3100A",
@@ -1412,11 +1412,11 @@
           "name": "Fairlife Nutrition Plan 30g High Quality Protein",
           "price": 5.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175432756797186.png",
-          "stock": 1,
-          "capacity": 3,
-          "fill_pct": 33,
+          "stock": 6,
+          "capacity": 6,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-23 06:22:20"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2FECB8B02B1009",
@@ -1424,11 +1424,11 @@
           "name": "Fairlife Vanilla Protein",
           "price": 5.25,
           "image": "https://image-us.sandstar.com/images/goods/000535/platgoods/a743c6ae-ae17-49ee-a05c-3438581609f1.jpg",
-          "stock": -1,
-          "capacity": 0,
-          "fill_pct": null,
+          "stock": 6,
+          "capacity": 6,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-14 05:54:16"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E4F01003",
@@ -1436,11 +1436,11 @@
           "name": "GATORADE 20OZ ORANGE",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063782730.jpg",
-          "stock": 4,
-          "capacity": 4,
+          "stock": 3,
+          "capacity": 3,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-15 15:38:54"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E40F1008",
@@ -1448,11 +1448,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176135320494550.png",
-          "stock": 4,
-          "capacity": 6,
-          "fill_pct": 67,
+          "stock": 5,
+          "capacity": 5,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-25 13:56:51"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2BDAE8D5FB1006",
@@ -1460,11 +1460,11 @@
           "name": "Gatorade Glacier Cherry",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174102825834521.png",
-          "stock": 2,
-          "capacity": 3,
-          "fill_pct": 67,
+          "stock": 1,
+          "capacity": 1,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-23 04:13:29"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E4141002",
@@ -1472,11 +1472,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 7,
-          "capacity": 7,
+          "stock": 6,
+          "capacity": 6,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:40:55"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -1484,11 +1484,11 @@
           "name": "Gatorade_Cool_Blue",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173685359821166.png",
-          "stock": 5,
+          "stock": 6,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-24 16:22:35"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B3136541BC31004",
@@ -1500,7 +1500,7 @@
           "capacity": 6,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2FE7209DA61003",
@@ -1509,10 +1509,10 @@
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172165768291916.png",
           "stock": 7,
-          "capacity": 11,
-          "fill_pct": 64,
+          "capacity": 7,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 13:24:39"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30B38D5A5B1002",
@@ -1524,7 +1524,19 @@
           "capacity": 1,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-10 22:49:21"
+          "stock_updated": "2026-11-28 20:54:15"
+        },
+        {
+          "skuid": "S0B246944E64D1000",
+          "barcode": "03422900",
+          "name": "Kit Kat King Size",
+          "price": 2.57,
+          "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176394279988812.png",
+          "stock": 5,
+          "capacity": 5,
+          "fill_pct": 100,
+          "stock_warning": 0,
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30B6667CA71002",
@@ -1532,11 +1544,11 @@
           "name": "Liquid D Mango",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178970499984960.png",
-          "stock": 5,
-          "capacity": 7,
-          "fill_pct": 71,
+          "stock": 6,
+          "capacity": 6,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-24 02:10:13"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30B2FAEB911000",
@@ -1548,7 +1560,7 @@
           "capacity": 4,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30B2FB9466100A",
@@ -1560,7 +1572,7 @@
           "capacity": 8,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E19E1000",
@@ -1568,11 +1580,11 @@
           "name": "M&M'S, Peanut Milk Chocolate Candy",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964102564.jpg",
-          "stock": 4,
-          "capacity": 10,
-          "fill_pct": 40,
+          "stock": 6,
+          "capacity": 8,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 13:24:39"
+          "stock_updated": "2026-11-28 21:31:40"
         },
         {
           "skuid": "S0B246944DEF51002",
@@ -1581,10 +1593,10 @@
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703603228.jpg",
           "stock": 5,
-          "capacity": 6,
-          "fill_pct": 83,
+          "capacity": 5,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-22 22:05:26"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30CDD32EDA1003",
@@ -1593,10 +1605,10 @@
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17463835125505.png",
           "stock": 5,
-          "capacity": 6,
-          "fill_pct": 83,
+          "capacity": 5,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 13:00:44"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944DEFB1003",
@@ -1604,11 +1616,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 0,
-          "capacity": 2,
-          "fill_pct": 0,
+          "stock": 7,
+          "capacity": 7,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 11:23:28"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -1620,7 +1632,7 @@
           "capacity": 8,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30022234F81004",
@@ -1632,7 +1644,7 @@
           "capacity": 2,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B27699FED1E1005",
@@ -1641,10 +1653,10 @@
           "price": 5.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173168999483124.png",
           "stock": 4,
-          "capacity": 5,
-          "fill_pct": 80,
+          "capacity": 4,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-26 07:34:12"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B26051286771004",
@@ -1656,7 +1668,7 @@
           "capacity": 2,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-13 08:30:24"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B25F6365FD11002",
@@ -1664,11 +1676,11 @@
           "name": "NutellaGo",
           "price": 3.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174353094847726.png",
-          "stock": 0,
-          "capacity": 2,
-          "fill_pct": 0,
+          "stock": 15,
+          "capacity": 16,
+          "fill_pct": 94,
           "stock_warning": 0,
-          "stock_updated": "2026-11-23 10:04:48"
+          "stock_updated": "2026-11-28 21:31:40"
         },
         {
           "skuid": "S0B246944E3D51001",
@@ -1676,11 +1688,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 6,
+          "stock": 9,
           "capacity": 9,
-          "fill_pct": 67,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 13:18:23"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2BAC9D24491002",
@@ -1688,11 +1700,11 @@
           "name": "Pop Secret popcorn",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176806597220021.png",
-          "stock": 4,
+          "stock": 7,
           "capacity": 7,
-          "fill_pct": 57,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-27 10:08:29"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2F619342CA1009",
@@ -1700,11 +1712,11 @@
           "name": "Powerade Zero Fruit Punch",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172366735251318.png",
-          "stock": 4,
+          "stock": 6,
           "capacity": 6,
-          "fill_pct": 67,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-26 18:47:22"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2F6194A055100A",
@@ -1712,11 +1724,11 @@
           "name": "Powerade Zero Grape",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175799657047375.png",
-          "stock": 4,
+          "stock": 5,
           "capacity": 5,
-          "fill_pct": 80,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-25 10:00:49"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2F61930CDF1009",
@@ -1725,10 +1737,22 @@
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176048132401919.png",
           "stock": 3,
-          "capacity": 4,
-          "fill_pct": 75,
+          "capacity": 3,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 18:06:55"
+          "stock_updated": "2026-11-28 20:54:15"
+        },
+        {
+          "skuid": "S0B246944E3B71005",
+          "barcode": "03444009",
+          "name": "REESE'S Peanut Butter 2 Cups",
+          "price": 2.57,
+          "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
+          "stock": 5,
+          "capacity": 5,
+          "fill_pct": 100,
+          "stock_warning": 0,
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E3C2100B",
@@ -1736,11 +1760,11 @@
           "name": "Skittles Original Candy",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177009328012364.png",
-          "stock": 0,
-          "capacity": 4,
-          "fill_pct": 0,
+          "stock": 1,
+          "capacity": 2,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-11-25 17:01:58"
+          "stock_updated": "2026-11-28 23:02:44"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -1748,11 +1772,11 @@
           "name": "Snickers Candy Bar",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594781894587.jpg",
-          "stock": 6,
-          "capacity": 7,
-          "fill_pct": 86,
+          "stock": 5,
+          "capacity": 5,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 13:18:23"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30D3F42A2E100A",
@@ -1764,7 +1788,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-11-18 18:33:58"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30CDD5FE8E1006",
@@ -1772,11 +1796,11 @@
           "name": "Snickers Pecan",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178257269042050.png",
-          "stock": -1,
-          "capacity": 1,
-          "fill_pct": -100,
+          "stock": 0,
+          "capacity": 0,
+          "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-11-25 09:34:03"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30D3F4D5051001",
@@ -1784,11 +1808,11 @@
           "name": "SNICKERS XTREME",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178257312503836.png",
-          "stock": 2,
-          "capacity": 2,
+          "stock": 1,
+          "capacity": 1,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-15 19:50:57"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B246944E4B51008",
@@ -1800,7 +1824,7 @@
           "capacity": 6,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2BDB15D6F41005",
@@ -1808,11 +1832,11 @@
           "name": "Starburst Fave Reds",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175355844746183.png",
-          "stock": 1,
-          "capacity": 6,
-          "fill_pct": 17,
+          "stock": 2,
+          "capacity": 2,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 01:29:41"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2BDB1580711003",
@@ -1820,11 +1844,11 @@
           "name": "Starburst original",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175337864986311.png",
-          "stock": 7,
-          "capacity": 8,
-          "fill_pct": 88,
+          "stock": 9,
+          "capacity": 9,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-26 18:47:22"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B30CDD73C721000",
@@ -1832,11 +1856,11 @@
           "name": "TAKIS FUEGO HOT CHILI PEPPER AND LIME",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174645971192562.png",
-          "stock": 1,
-          "capacity": 1,
+          "stock": 7,
+          "capacity": 7,
           "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-13 16:37:40"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2FED291FB81003",
@@ -1844,11 +1868,11 @@
           "name": "Tropicana Orange Juice",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176954850457683.png",
-          "stock": 3,
-          "capacity": 3,
-          "fill_pct": 100,
+          "stock": 0,
+          "capacity": 0,
+          "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-11-09 14:13:53"
+          "stock_updated": "2026-11-28 20:54:15"
         },
         {
           "skuid": "S0B2D48452F7E1005",
@@ -1856,11 +1880,11 @@
           "name": "Vita coconut water",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176913044023980.png",
-          "stock": 1,
-          "capacity": 3,
-          "fill_pct": 33,
+          "stock": 0,
+          "capacity": 1,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-11-22 07:08:42"
+          "stock_updated": "2026-11-28 21:31:40"
         },
         {
           "skuid": "S0B2F619785511007",
@@ -1869,10 +1893,10 @@
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176953552008452.png",
           "stock": 5,
-          "capacity": 6,
-          "fill_pct": 83,
+          "capacity": 5,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-11-25 02:04:35"
+          "stock_updated": "2026-11-28 20:54:15"
         }
       ]
     },
@@ -2337,11 +2361,11 @@
           "name": "NutellaGo",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174353094847726.png",
-          "stock": 9,
+          "stock": 8,
           "capacity": 10,
-          "fill_pct": 90,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-11-24 20:32:39"
+          "stock_updated": "2026-11-29 02:27:52"
         },
         {
           "skuid": "S0B246944E3D51001",
@@ -2349,11 +2373,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.6,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 15,
+          "stock": 14,
           "capacity": 15,
-          "fill_pct": 100,
+          "fill_pct": 93,
           "stock_warning": 0,
-          "stock_updated": "2026-11-19 15:47:50"
+          "stock_updated": "2026-11-29 02:27:52"
         },
         {
           "skuid": "S0B2F619342CA1009",
@@ -2397,11 +2421,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 12,
-          "fill_pct": 50,
+          "fill_pct": 42,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 18:42:05"
+          "stock_updated": "2026-11-29 02:27:52"
         },
         {
           "skuid": "S0B246944E3C2100B",

@@ -7467,3 +7467,17 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-11-30T01:07:29Z,16213,haven,TheHaven#2-cooler,S0B246944DEAE1000,04963406,Coca-Cola 12oz can,2.57,9,8,-1
 2026-11-30T01:07:29Z,16213,haven,TheHaven#2-cooler,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.57,17,16,-1
 2026-11-30T01:07:29Z,16213,haven,TheHaven#2-cooler,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.57,8,7,-1
+2026-11-30T10:18:03Z,15519,doylestown,333 North Broad Ambient,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.57,-2,-4,-2
+2026-11-30T10:18:03Z,15519,doylestown,333 North Broad Ambient,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.57,15,14,-1
+2026-11-30T10:18:03Z,15519,doylestown,333 North Broad Ambient,S0B2FE7209DA61003,014100077602,Goldfish Cheddar,2.57,6,5,-1
+2026-11-30T10:18:03Z,15519,doylestown,333 North Broad Ambient,S0B2C6BE9F76D100A,2410012261,Cheez-It 1.5 oz,2.5,5,4,-1
+2026-11-30T10:18:03Z,16214,doylestown,333 North Broad Cooler,S0B3136541BC31004,049000067330,Gold Peak - Sweet Tea,3.0,3,2,-1
+2026-11-30T10:18:03Z,16214,doylestown,333 North Broad Cooler,S0B2D3E6D7FBD1003,041508265089,S. Pellegrino Lemonade 11.15oz,3.77,2,1,-1
+2026-11-30T10:18:03Z,16214,doylestown,333 North Broad Cooler,S0B246944DEAE1000,04963406,Coca-Cola 12oz can,2.6,2,0,-2
+2026-11-30T10:18:03Z,16214,doylestown,333 North Broad Cooler,S0B246944DECF100B,786162150004,XXX Acai-Blueberry-Pomegranate 20 Oz Bottle,3.27,1,0,-1
+2026-11-30T10:18:03Z,16214,doylestown,333 North Broad Cooler,S0B27699FEE4D1004,078000001143,12oz Canada Dry ginger ale,2.57,3,2,-1
+2026-11-30T10:18:03Z,129111,philly,Philly TrueCooler II,S0B246944E64D1000,03422900,Kit Kat King Size,2.57,5,4,-1
+2026-11-30T10:18:03Z,129111,philly,Philly TrueCooler II,S0B25F6365FD11002,0980080005,NutellaGo,3.25,14,12,-2
+2026-11-30T10:18:03Z,129111,philly,Philly TrueCooler II,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.57,7,6,-1
+2026-11-30T10:18:03Z,129111,philly,Philly TrueCooler II,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.57,5,3,-2
+2026-11-30T10:18:03Z,129111,philly,Philly TrueCooler II,S0B2A44D16D23100C,88939200170,Celsius Cherry Cola,3.57,4,3,-1

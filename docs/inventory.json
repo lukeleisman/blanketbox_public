@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:52:08Z",
+  "updated": "2026-12-04T17:44:29Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -763,11 +763,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.6,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 15,
+          "stock": 14,
           "capacity": 27,
-          "fill_pct": 56,
+          "fill_pct": 52,
           "stock_warning": 0,
-          "stock_updated": "2026-12-03 13:20:57"
+          "stock_updated": "2026-12-04 11:30:07"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -955,11 +955,11 @@
           "name": "MONSTER ENERGY ULTRA BLUE HAWAIIAN",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17463835125505.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 8,
-          "fill_pct": 75,
+          "fill_pct": 62,
           "stock_warning": 0,
-          "stock_updated": "2026-11-29 16:10:47"
+          "stock_updated": "2026-12-04 06:01:11"
         },
         {
           "skuid": "S0B246944DEFB1003",
@@ -967,11 +967,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 15,
+          "stock": 14,
           "capacity": 32,
-          "fill_pct": 47,
+          "fill_pct": 44,
           "stock_warning": 0,
-          "stock_updated": "2026-12-03 06:02:59"
+          "stock_updated": "2026-12-04 06:01:11"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -979,11 +979,11 @@
           "name": "Monster Ultra Fantasy Ruby Red 500ml",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178488332087637.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 9,
-          "fill_pct": 33,
+          "fill_pct": 22,
           "stock_warning": 0,
-          "stock_updated": "2026-12-03 17:01:10"
+          "stock_updated": "2026-12-04 05:15:52"
         },
         {
           "skuid": "S0B27699FED6C1005",
@@ -1159,11 +1159,11 @@
           "name": "Voss Water",
           "price": 6.99,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177972712811977.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 4,
-          "fill_pct": 75,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-03 07:45:37"
+          "stock_updated": "2026-12-04 09:20:06"
         },
         {
           "skuid": "S0B246944DECF100B",
@@ -1304,11 +1304,11 @@
           "name": "Celsius Orange",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176852826423823.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 20:54:15"
+          "stock_updated": "2026-12-04 06:48:56"
         },
         {
           "skuid": "S0B2C6BE9F76D100A",
@@ -1412,11 +1412,11 @@
           "name": "Fairlife Nutrition Plan 30g High Quality Protein",
           "price": 5.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175432756797186.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 20:54:15"
+          "stock_updated": "2026-12-04 11:06:17"
         },
         {
           "skuid": "S0B2FECB8B02B1009",
@@ -2493,11 +2493,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 8,
-          "fill_pct": 75,
+          "fill_pct": 62,
           "stock_warning": 0,
-          "stock_updated": "2026-12-03 10:56:26"
+          "stock_updated": "2026-12-04 10:14:41"
         },
         {
           "skuid": "S0B30CDD73C721000",

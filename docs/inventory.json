@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:46:29Z",
+  "updated": "2026-12-05T23:51:54Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -282,11 +282,11 @@
           "name": "M&M'S, Peanut Milk Chocolate Candy",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964102564.jpg",
-          "stock": 14,
+          "stock": 13,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:13:41"
+          "stock_updated": "2026-12-05 15:32:42"
         },
         {
           "skuid": "S0B29439727A41005",
@@ -354,11 +354,11 @@
           "name": "NutellaGo",
           "price": 2.77,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174353094847726.png",
-          "stock": 10,
+          "stock": 9,
           "capacity": 10,
-          "fill_pct": 100,
+          "fill_pct": 90,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:06:58"
+          "stock_updated": "2026-12-05 15:26:11"
         },
         {
           "skuid": "S0B246944E3D51001",
@@ -522,11 +522,11 @@
           "name": "Sour Skittles",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176160435418133.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 5,
-          "fill_pct": 80,
+          "fill_pct": 60,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:06:58"
+          "stock_updated": "2026-12-05 15:26:11"
         },
         {
           "skuid": "S0B2BDB15D6F41005",
@@ -570,11 +570,11 @@
           "name": "TAKIS FUEGO HOT CHILI PEPPER AND LIME",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174645971192562.png",
-          "stock": 10,
+          "stock": 9,
           "capacity": 12,
-          "fill_pct": 83,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:06:58"
+          "stock_updated": "2026-12-05 15:26:11"
         },
         {
           "skuid": "S0B248CF276E61007",
@@ -979,11 +979,11 @@
           "name": "Monster Ultra Fantasy Ruby Red 500ml",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178488332087637.png",
-          "stock": 11,
+          "stock": 10,
           "capacity": 11,
-          "fill_pct": 100,
+          "fill_pct": 91,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:26:49"
+          "stock_updated": "2026-12-05 15:25:48"
         },
         {
           "skuid": "S0B27699FED6C1005",
@@ -1340,11 +1340,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 11,
+          "stock": 9,
           "capacity": 13,
-          "fill_pct": 85,
+          "fill_pct": 69,
           "stock_warning": 0,
-          "stock_updated": "2026-12-04 21:47:17"
+          "stock_updated": "2026-12-05 16:59:01"
         },
         {
           "skuid": "S0B2BAC924065100B",
@@ -1676,11 +1676,11 @@
           "name": "NutellaGo",
           "price": 3.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174353094847726.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 16,
-          "fill_pct": 38,
+          "fill_pct": 31,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 05:33:30"
+          "stock_updated": "2026-12-05 13:57:22"
         },
         {
           "skuid": "S0B246944E3D51001",
@@ -1700,11 +1700,11 @@
           "name": "Pop Secret popcorn",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176806597220021.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 20:54:15"
+          "stock_updated": "2026-12-05 13:57:22"
         },
         {
           "skuid": "S0B2F619342CA1009",
@@ -1748,11 +1748,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 3,
+          "stock": 1,
           "capacity": 5,
-          "fill_pct": 60,
+          "fill_pct": 20,
           "stock_warning": 0,
-          "stock_updated": "2026-12-04 17:07:37"
+          "stock_updated": "2026-12-05 12:52:54"
         },
         {
           "skuid": "S0B246944E3C2100B",
@@ -1844,11 +1844,11 @@
           "name": "Starburst original",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175337864986311.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 9,
-          "fill_pct": 89,
+          "fill_pct": 78,
           "stock_warning": 0,
-          "stock_updated": "2026-12-01 23:21:45"
+          "stock_updated": "2026-12-05 13:57:22"
         },
         {
           "skuid": "S0B30CDD73C721000",

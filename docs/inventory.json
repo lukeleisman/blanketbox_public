@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:06:32Z",
+  "updated": "2026-12-06T15:52:56Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -8,8 +8,8 @@
       "machine_name": "333 North Broad Ambient",
       "address": "333 North Broad Doylestown PA, 18901",
       "total_skus": 51,
-      "in_stock": 47,
-      "out_of_stock": 4,
+      "in_stock": 45,
+      "out_of_stock": 6,
       "low_stock": 0,
       "products": [
         {
@@ -438,11 +438,11 @@
           "name": "Skittles Tropical",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175355854839065.png",
-          "stock": 1,
+          "stock": 0,
           "capacity": 4,
-          "fill_pct": 25,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:06:58"
+          "stock_updated": "2026-12-06 01:54:09"
         },
         {
           "skuid": "S0B30022A02171005",
@@ -618,11 +618,11 @@
           "name": "Wild Berry Skittles",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174196255228456.png",
-          "stock": 1,
+          "stock": 0,
           "capacity": 4,
-          "fill_pct": 25,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:06:58"
+          "stock_updated": "2026-12-06 01:54:09"
         }
       ]
     },
@@ -1676,11 +1676,11 @@
           "name": "NutellaGo",
           "price": 3.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174353094847726.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 16,
-          "fill_pct": 25,
+          "fill_pct": 19,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 21:46:54"
+          "stock_updated": "2026-12-06 00:31:38"
         },
         {
           "skuid": "S0B246944E3D51001",

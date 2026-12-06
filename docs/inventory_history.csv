@@ -7724,3 +7724,6 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-06T06:06:32Z,16213,haven,TheHaven#2-cooler,S0B246944E40F1008,052000328660,Gatorade Fruit Punch,3.25,2,1,-1
 2026-12-06T06:06:32Z,16213,haven,TheHaven#2-cooler,S0B2F61930CDF1009,0049000050752,Powerade Zero Mixed Berry 20floz,3.27,6,4,-2
 2026-12-06T06:06:32Z,16213,haven,TheHaven#2-cooler,S0B25F6365FD11002,0980080005,NutellaGo,3.0,8,7,-1
+2026-12-06T15:52:56Z,15519,doylestown,333 North Broad Ambient,S0B2BE0D01EC7100A,040000001638,Skittles Tropical,2.57,1,0,-1
+2026-12-06T15:52:56Z,15519,doylestown,333 North Broad Ambient,S0B27699FEBC61004,040000001621,Wild Berry Skittles,2.57,1,0,-1
+2026-12-06T15:52:56Z,129111,philly,Philly TrueCooler II,S0B25F6365FD11002,0980080005,NutellaGo,3.25,4,3,-1

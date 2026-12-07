@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:01:19Z",
+  "updated": "2026-12-07T15:58:13Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -426,11 +426,11 @@
           "name": "Skittles Original Candy",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594963942772.jpg",
-          "stock": 8,
+          "stock": 7,
           "capacity": 9,
-          "fill_pct": 89,
+          "fill_pct": 78,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:06:58"
+          "stock_updated": "2026-12-07 01:31:02"
         },
         {
           "skuid": "S0B2BE0D01EC7100A",
@@ -823,11 +823,11 @@
           "name": "Fairlife Vanilla Protein",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000535/platgoods/a743c6ae-ae17-49ee-a05c-3438581609f1.jpg",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:26:49"
+          "stock_updated": "2026-12-07 07:05:45"
         },
         {
           "skuid": "S0B246944E4F01003",
@@ -1198,8 +1198,8 @@
       "machine_name": "Philly TrueCooler II",
       "address": "4200 Ludlow St, Philadelphia PA, 19104",
       "total_skus": 58,
-      "in_stock": 48,
-      "out_of_stock": 10,
+      "in_stock": 47,
+      "out_of_stock": 11,
       "low_stock": 0,
       "products": [
         {
@@ -1340,11 +1340,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 7,
+          "stock": 6,
           "capacity": 13,
-          "fill_pct": 54,
+          "fill_pct": 46,
           "stock_warning": 0,
-          "stock_updated": "2026-12-06 17:18:13"
+          "stock_updated": "2026-12-07 01:16:09"
         },
         {
           "skuid": "S0B2BAC924065100B",
@@ -1424,11 +1424,11 @@
           "name": "Fairlife Vanilla Protein",
           "price": 5.25,
           "image": "https://image-us.sandstar.com/images/goods/000535/platgoods/a743c6ae-ae17-49ee-a05c-3438581609f1.jpg",
-          "stock": 1,
+          "stock": 0,
           "capacity": 6,
-          "fill_pct": 17,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-06 20:14:06"
+          "stock_updated": "2026-12-07 09:20:38"
         },
         {
           "skuid": "S0B246944E4F01003",
@@ -1544,11 +1544,11 @@
           "name": "Liquid D Mango",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178970499984960.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-01 02:23:58"
+          "stock_updated": "2026-12-07 02:40:57"
         },
         {
           "skuid": "S0B30B2FAEB911000",
@@ -2169,11 +2169,11 @@
           "name": "Goldfish Cheddar",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172165768291916.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 9,
-          "fill_pct": 67,
+          "fill_pct": 56,
           "stock_warning": 0,
-          "stock_updated": "2026-12-04 17:13:06"
+          "stock_updated": "2026-12-07 08:29:16"
         },
         {
           "skuid": "S0B30F2100488100A",
@@ -2361,11 +2361,11 @@
           "name": "Monster Zero Sugar Guava",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473811426492.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 10,
-          "fill_pct": 80,
+          "fill_pct": 70,
           "stock_warning": 0,
-          "stock_updated": "2026-12-04 20:25:19"
+          "stock_updated": "2026-12-07 07:23:17"
         },
         {
           "skuid": "S0B25F6365FD11002",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:54:59Z",
+  "updated": "2026-12-08T16:15:19Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -1183,11 +1183,11 @@
           "name": "York Peppermint Patties - Snack Size",
           "price": 0.75,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179181936982714.png",
-          "stock": 166,
+          "stock": 164,
           "capacity": 170,
-          "fill_pct": 98,
+          "fill_pct": 96,
           "stock_warning": 0,
-          "stock_updated": "2026-12-07 11:29:03"
+          "stock_updated": "2026-12-08 06:49:29"
         }
       ]
     },
@@ -1302,7 +1302,7 @@
           "skuid": "S0B2C6BE9F76D100A",
           "barcode": "2410012261",
           "name": "Cheez-It 1.5 oz",
-          "price": 2.0,
+          "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17700948562425.png",
           "stock": 7,
           "capacity": 7,
@@ -1482,7 +1482,7 @@
           "skuid": "S0C325585C40A1007",
           "barcode": "017082009357",
           "name": "Jack Links BSC",
-          "price": 2.27,
+          "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179666959418754.png",
           "stock": 8,
           "capacity": 8,
@@ -1496,11 +1496,11 @@
           "name": "Kim Nori Seaweed",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178965721524086.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-07 14:40:59"
+          "stock_updated": "2026-12-08 06:48:50"
         },
         {
           "skuid": "S0B246944E64D1000",
@@ -1554,7 +1554,7 @@
           "skuid": "S0D32558844D11008",
           "barcode": "044700361139",
           "name": "Lunchables",
-          "price": 4.0,
+          "price": 4.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179666975823357.png",
           "stock": 4,
           "capacity": 4,
@@ -1652,11 +1652,11 @@
           "name": "NutellaGo",
           "price": 3.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174353094847726.png",
-          "stock": 18,
+          "stock": 17,
           "capacity": 18,
-          "fill_pct": 100,
+          "fill_pct": 94,
           "stock_warning": 0,
-          "stock_updated": "2026-12-07 14:40:59"
+          "stock_updated": "2026-12-08 06:48:50"
         },
         {
           "skuid": "S0B246944E3D51001",
@@ -1818,7 +1818,7 @@
           "skuid": "S0C32558166211004",
           "barcode": "021000083664",
           "name": "Velveeta Buffalo",
-          "price": 3.57,
+          "price": 4.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179666930805947.png",
           "stock": 5,
           "capacity": 5,
@@ -1859,8 +1859,8 @@
       "machine_name": "TheHaven#2-cooler",
       "address": "1000 Terrain St, Malvern, PA 19355",
       "total_skus": 55,
-      "in_stock": 46,
-      "out_of_stock": 9,
+      "in_stock": 45,
+      "out_of_stock": 10,
       "low_stock": 0,
       "products": [
         {
@@ -1869,11 +1869,11 @@
           "name": "12oz Canada Dry ginger ale",
           "price": 2.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473758801395.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 9,
-          "fill_pct": 67,
+          "fill_pct": 56,
           "stock_warning": 0,
-          "stock_updated": "2026-12-07 20:18:25"
+          "stock_updated": "2026-12-08 00:21:14"
         },
         {
           "skuid": "S0B2740EB95E01006",
@@ -1951,7 +1951,7 @@
           "skuid": "S0B27699FEA161007",
           "barcode": "024100123223",
           "name": "Cheez It Original",
-          "price": 2.07,
+          "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173254819896872.png",
           "stock": 9,
           "capacity": 10,
@@ -2013,11 +2013,11 @@
           "name": "Every daze Konjac",
           "price": 3.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178666881468049.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-10-28 14:50:30"
+          "stock_updated": "2026-12-08 00:21:14"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -2085,11 +2085,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.25,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063790629.jpg",
-          "stock": 1,
+          "stock": 0,
           "capacity": 6,
-          "fill_pct": 17,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 21:48:11"
+          "stock_updated": "2026-12-08 00:21:14"
         },
         {
           "skuid": "S0B246944E4141002",
@@ -2455,7 +2455,7 @@
           "skuid": "S0B30CDD73C721000",
           "barcode": "757528005047",
           "name": "TAKIS FUEGO HOT CHILI PEPPER AND LIME",
-          "price": 2.27,
+          "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174645971192562.png",
           "stock": 8,
           "capacity": 10,
@@ -2531,11 +2531,23 @@
       "location_name": "mHUB Prototyping Shop",
       "machine_name": "mHUBPrototypingShop",
       "address": "1623 W Fulton St",
-      "total_skus": 31,
-      "in_stock": 22,
-      "out_of_stock": 9,
+      "total_skus": 49,
+      "in_stock": 42,
+      "out_of_stock": 7,
       "low_stock": 0,
       "products": [
+        {
+          "skuid": "S0B325644EA041003",
+          "barcode": "F0B325644EA041001",
+          "name": "18 compartment organizer",
+          "price": 8.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/b09e15f8-668b-4fa1-a2e1-1b2c70db623d.jpg",
+          "stock": 4,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
+        },
         {
           "skuid": "S0B2E969DD74F1004",
           "barcode": "075353035054",
@@ -2546,7 +2558,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E969CF9C5100B",
@@ -2558,7 +2570,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E96B92726100C",
@@ -2570,7 +2582,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E96BB70CA100B",
@@ -2582,7 +2594,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E96BC970C100C",
@@ -2594,7 +2606,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E92BC88C61003",
@@ -2606,7 +2618,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0B3256429F95100B",
+          "barcode": "F0B3256429F951009",
+          "name": "Allex Desk Scissors",
+          "price": 15.6,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/41934851-6663-4846-a33a-602af304cfe2.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E96B27D89100B",
@@ -2618,7 +2642,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0D32562FFE001001",
+          "barcode": "660559017500",
+          "name": "CAT6 Patch Cable 3 Ft",
+          "price": 10.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/1a1a04c7-d823-4b48-a92c-7a59eaa86ee9.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E92C8030B1006",
@@ -2626,11 +2662,23 @@
           "name": "Dremel Kit",
           "price": 24.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178051747690427.png",
-          "stock": 0,
+          "stock": 2,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:55"
+        },
+        {
+          "skuid": "S0B3256569FED1002",
+          "barcode": "F0B3256569FED1000",
+          "name": "Fiskars Sewing Kit",
+          "price": 7.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/05c4cb62-9a7e-49a5-be14-9a7414321a2a.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E96FD98A4100C",
@@ -2642,7 +2690,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E970133261008",
@@ -2654,7 +2702,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0B32565D615C100C",
+          "barcode": "F0B32565D615C100A",
+          "name": "Glue Caddy",
+          "price": 15.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/1ebbd220-d6f2-4a7e-bf05-14e0fa57e18a.jpg",
+          "stock": 3,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E96BE1F4D100A",
@@ -2666,7 +2726,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E971452D11007",
@@ -2678,7 +2738,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E92C61D541003",
@@ -2690,7 +2750,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E969A0D87100C",
@@ -2702,7 +2762,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E92BFB7E01007",
@@ -2714,7 +2774,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2DD932E3FB100D",
@@ -2726,7 +2786,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0D32565117AA1007",
+          "barcode": "F0D32565117AA1005",
+          "name": "Micro Sponges",
+          "price": 8.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/a4fc461e-922f-4288-9040-f56502da0199.jpg",
+          "stock": 3,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E96A069391004",
@@ -2738,7 +2810,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-03 14:02:56"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E92CCA1881001",
@@ -2746,11 +2818,47 @@
           "name": "mix measure bucket",
           "price": 1.0,
           "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/3d42dfeb-710b-4e2a-9138-167669f2822a.jpg",
-          "stock": 0,
+          "stock": 9,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:55"
+        },
+        {
+          "skuid": "S0B325641AE8F100B",
+          "barcode": "F0B325641AE8F1009",
+          "name": "Mixed Detail Sanders",
+          "price": 21.37,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/cc0d45dd-9f14-444d-a444-1d0b7936d69a.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
+        },
+        {
+          "skuid": "S0D325640963B1008",
+          "barcode": "F0D325640963B1006",
+          "name": "Nail Clippers",
+          "price": 22.8,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/d657d4e0-c184-4183-ac79-a22df5a772e5.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
+        },
+        {
+          "skuid": "S0C32565903171005",
+          "barcode": "F0C32565903171003",
+          "name": "Nippers",
+          "price": 22.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/8fe0bc3b-cf0f-402f-9696-887b06673f94.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E96A2567A100A",
@@ -2762,7 +2870,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E96C007F01002",
@@ -2774,7 +2882,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E970C27C91001",
@@ -2786,7 +2894,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0C3256542F791005",
+          "barcode": "F0C3256542F791003",
+          "name": "Ratchet Screwdriver Ser",
+          "price": 25.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/2a649905-da5d-4bb1-bbdc-6416a5a82362.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E92CBE7C81009",
@@ -2798,7 +2918,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2EE523C358100C",
@@ -2810,7 +2930,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0D32565FDEE91007",
+          "barcode": "F0D32565FDEE91005",
+          "name": "Ruler with clip",
+          "price": 12.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/7b9baee3-dcf4-43dd-929f-f3b2aa525fe7.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E969B9C5A1003",
@@ -2822,7 +2954,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E9716D5621005",
@@ -2834,7 +2966,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E96B459A51002",
@@ -2846,7 +2978,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2E96B6592E100A",
@@ -2858,7 +2990,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0D325643F5AA100A",
+          "barcode": "F0D325643F5AA1008",
+          "name": "Tekton Needle Nose Pliers",
+          "price": 16.53,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/aacb59f1-fade-41af-945d-3b2c7d52ebbe.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E96FFE2AF1004",
@@ -2870,7 +3014,7 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
         },
         {
           "skuid": "S0B2DD9363C581002",
@@ -2882,7 +3026,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0C32565B0C3F1007",
+          "barcode": "F0C32565B0C3F1005",
+          "name": "Utensil Set",
+          "price": 9.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/7e69d406-5e0e-4c33-92b2-665a5ab0c1a6.jpg",
+          "stock": 5,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2E96B761A41003",
@@ -2894,7 +3050,19 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:17"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0D3256479A091009",
+          "barcode": "F0D3256479A091007",
+          "name": "Velcro cord ties",
+          "price": 7.75,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/218f31e8-b23b-41de-b923-2ef26eca6df1.jpg",
+          "stock": 3,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         },
         {
           "skuid": "S0B2DD93A4DA6100D",
@@ -2906,7 +3074,55 @@
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-02 12:56:16"
+          "stock_updated": "2026-12-08 09:50:54"
+        },
+        {
+          "skuid": "S0B32564C5E9F1007",
+          "barcode": "F0B32564C5E9F1005",
+          "name": "Weldwood Contact Cement",
+          "price": 16.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/1c6dbef4-56e2-4e07-9dfc-87771d908cec.jpg",
+          "stock": 3,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
+        },
+        {
+          "skuid": "S0B3256498D7A1006",
+          "barcode": "F0B3256498D7A1004",
+          "name": "Weller Lead Free Solder",
+          "price": 40.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/e605975f-a189-458f-9494-d351edfa2df8.jpg",
+          "stock": 2,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
+        },
+        {
+          "skuid": "S0B325646335C100C",
+          "barcode": "F0B325646335C100A",
+          "name": "Weller Soldering Kit",
+          "price": 56.0,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/e53fa489-8c3b-448d-be1b-e5e780fdda01.jpg",
+          "stock": 2,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
+        },
+        {
+          "skuid": "S0C32563DE8361008",
+          "barcode": "F0C32563DE8361006",
+          "name": "XTC-3D",
+          "price": 21.96,
+          "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/6f9245d9-3480-4143-b827-3bfe1a0c1e3f.jpg",
+          "stock": 4,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-08 09:50:55"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:14:01Z",
+  "updated": "2026-12-14T16:05:56Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -967,11 +967,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 25,
+          "stock": 22,
           "capacity": 28,
-          "fill_pct": 89,
+          "fill_pct": 79,
           "stock_warning": 0,
-          "stock_updated": "2026-12-11 06:01:42"
+          "stock_updated": "2026-12-14 06:03:16"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -991,11 +991,11 @@
           "name": "Monster Zero Sugar Guava",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473811426492.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 8,
-          "fill_pct": 38,
+          "fill_pct": 25,
           "stock_warning": 0,
-          "stock_updated": "2026-12-12 16:39:37"
+          "stock_updated": "2026-12-14 06:03:16"
         },
         {
           "skuid": "S0B300263EBDF1004",
@@ -1328,11 +1328,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 9,
+          "stock": 8,
           "capacity": 13,
-          "fill_pct": 69,
+          "fill_pct": 62,
           "stock_warning": 0,
-          "stock_updated": "2026-12-13 17:59:34"
+          "stock_updated": "2026-12-13 20:35:16"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -1844,11 +1844,11 @@
           "name": "VITAMIN WATER DRAGONFRUIT",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176953552008452.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-11-28 20:54:15"
+          "stock_updated": "2026-12-14 05:02:16"
         }
       ]
     },
@@ -1989,11 +1989,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 7,
+          "stock": 5,
           "capacity": 8,
-          "fill_pct": 88,
+          "fill_pct": 62,
           "stock_warning": 0,
-          "stock_updated": "2026-12-12 20:46:20"
+          "stock_updated": "2026-12-14 08:56:13"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -2097,11 +2097,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 3,
+          "stock": 2,
           "capacity": 4,
-          "fill_pct": 75,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-10 07:28:41"
+          "stock_updated": "2026-12-14 09:45:19"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -2337,11 +2337,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 11,
+          "stock": 10,
           "capacity": 13,
-          "fill_pct": 85,
+          "fill_pct": 77,
           "stock_warning": 0,
-          "stock_updated": "2026-12-12 21:56:47"
+          "stock_updated": "2026-12-14 08:56:13"
         },
         {
           "skuid": "S0B2BAC9D24491002",
@@ -2397,11 +2397,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 3,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-08 19:05:35"
+          "stock_updated": "2026-12-14 08:56:13"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -2493,11 +2493,11 @@
           "name": "Vitamin Water Tropical Citrus",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176040330342693.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 2,
-          "fill_pct": 100,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-11-22 02:05:24"
+          "stock_updated": "2026-12-14 09:45:19"
         },
         {
           "skuid": "S0B2F61985D4D1008",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:27:53Z",
+  "updated": "2026-12-17T17:17:41Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -811,11 +811,11 @@
           "name": "Fairlife Nutrition Plan 30g High Quality Protein",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177023836433496.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-08 10:40:15"
+          "stock_updated": "2026-12-17 10:12:59"
         },
         {
           "skuid": "S0B2FECB8B02B1009",
@@ -967,11 +967,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 20,
+          "stock": 18,
           "capacity": 28,
-          "fill_pct": 71,
+          "fill_pct": 64,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 10:44:48"
+          "stock_updated": "2026-12-17 09:31:52"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -1268,11 +1268,11 @@
           "name": "Celsius Orange",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176852826423823.png",
-          "stock": 5,
+          "stock": 3,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 15:17:21"
+          "stock_updated": "2026-12-17 08:14:25"
         },
         {
           "skuid": "S0B2C6BE9F76D100A",
@@ -1796,11 +1796,11 @@
           "name": "Tropicana Orange Juice",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176954850457683.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:58:31"
+          "stock_updated": "2026-12-17 07:00:23"
         },
         {
           "skuid": "S0C32558166211004",
@@ -1847,8 +1847,8 @@
       "machine_name": "TheHaven#2-cooler",
       "address": "1000 Terrain St, Malvern, PA 19355",
       "total_skus": 54,
-      "in_stock": 45,
-      "out_of_stock": 9,
+      "in_stock": 49,
+      "out_of_stock": 5,
       "low_stock": 0,
       "products": [
         {
@@ -1900,16 +1900,16 @@
           "stock_updated": "2026-10-25 18:09:14"
         },
         {
-          "skuid": "S0B2A44D16D23100C",
-          "barcode": "88939200170",
-          "name": "Celsius Cherry Cola",
+          "skuid": "S0B2D0552D8121008",
+          "barcode": "8939200091",
+          "name": "Celsius Grape",
           "price": 3.57,
-          "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176202960060787.png",
-          "stock": 0,
+          "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174721875268245.png",
+          "stock": 6,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-11-20 11:54:24"
+          "stock_updated": "2026-12-17 09:31:48"
         },
         {
           "skuid": "S0B246944E4EB1007",
@@ -1917,23 +1917,11 @@
           "name": "Celsius Kiwi Guava",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/mergoods/1633372949844.jpeg",
-          "stock": 0,
+          "stock": 6,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-01 10:02:42"
-        },
-        {
-          "skuid": "S0B246944E5841006",
-          "barcode": "889392000313",
-          "name": "Celsius Orange",
-          "price": 3.57,
-          "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929064163545.jpg",
-          "stock": 0,
-          "capacity": 0,
-          "fill_pct": null,
-          "stock_warning": 0,
-          "stock_updated": "2026-11-29 15:08:58"
+          "stock_updated": "2026-12-17 09:31:48"
         },
         {
           "skuid": "S0B27699FEA161007",
@@ -1977,11 +1965,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 4,
+          "stock": 8,
           "capacity": 8,
-          "fill_pct": 50,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 21:05:09"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -2001,11 +1989,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 1,
+          "stock": 5,
           "capacity": 9,
-          "fill_pct": 11,
+          "fill_pct": 56,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 02:36:24"
+          "stock_updated": "2026-12-17 10:11:35"
         },
         {
           "skuid": "S0B30016DFAA81002",
@@ -2097,11 +2085,11 @@
           "name": "Gatorade_Cool_Blue",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063766829.jpg",
-          "stock": 5,
+          "stock": 6,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 21:05:09"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B2FE7209DA61003",
@@ -2169,11 +2157,11 @@
           "name": "Jennie\u2019s Coconut bites",
           "price": 15.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177619046579382.png",
-          "stock": 0,
+          "stock": 1,
           "capacity": 1,
-          "fill_pct": 0,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-12-11 13:56:12"
+          "stock_updated": "2026-12-17 09:31:48"
         },
         {
           "skuid": "S0B30B38D5A5B1002",
@@ -2193,11 +2181,11 @@
           "name": "Kit Kat King Size",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176394279988812.png",
-          "stock": 6,
+          "stock": 8,
           "capacity": 10,
-          "fill_pct": 60,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 16:21:21"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B30B2FAEB911000",
@@ -2265,11 +2253,11 @@
           "name": "Monster Energy",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703603228.jpg",
-          "stock": 5,
+          "stock": 8,
           "capacity": 8,
-          "fill_pct": 62,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 21:05:51"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B30CDD32EDA1003",
@@ -2277,11 +2265,11 @@
           "name": "MONSTER ENERGY ULTRA BLUE HAWAIIAN",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17463835125505.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-09 07:16:51"
+          "stock_updated": "2026-12-17 08:38:00"
         },
         {
           "skuid": "S0B246944DEFB1003",
@@ -2289,11 +2277,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 2,
+          "stock": 6,
           "capacity": 3,
-          "fill_pct": 67,
+          "fill_pct": 200,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 10:48:45"
+          "stock_updated": "2026-12-17 10:11:35"
         },
         {
           "skuid": "S0B27699FED6C1005",
@@ -2306,6 +2294,18 @@
           "fill_pct": 86,
           "stock_warning": 0,
           "stock_updated": "2026-12-15 02:36:24"
+        },
+        {
+          "skuid": "S0B3283AB347E1005",
+          "barcode": "028000616212",
+          "name": "Nesquick Chocolate Milk",
+          "price": 3.0,
+          "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177833627923565.png",
+          "stock": 7,
+          "capacity": 0,
+          "fill_pct": null,
+          "stock_warning": 0,
+          "stock_updated": "2026-12-17 09:31:48"
         },
         {
           "skuid": "S0B25F6365FD11002",
@@ -2325,11 +2325,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 8,
+          "stock": 13,
           "capacity": 13,
-          "fill_pct": 62,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 17:46:19"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B2BAC9D24491002",
@@ -2349,11 +2349,11 @@
           "name": "Powerade Zero Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172366735251318.png",
-          "stock": 1,
+          "stock": 3,
           "capacity": 6,
-          "fill_pct": 17,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 07:16:13"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B2F6194A055100A",
@@ -2365,7 +2365,7 @@
           "capacity": 6,
           "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-09 08:48:59"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B2F61930CDF1009",
@@ -2385,11 +2385,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 2,
+          "stock": 4,
           "capacity": 3,
-          "fill_pct": 67,
+          "fill_pct": 133,
           "stock_warning": 0,
-          "stock_updated": "2026-12-14 08:56:13"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -2397,11 +2397,11 @@
           "name": "Snickers Candy Bar",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594781894587.jpg",
-          "stock": 1,
+          "stock": 10,
           "capacity": 3,
-          "fill_pct": 33,
+          "fill_pct": 333,
           "stock_warning": 0,
-          "stock_updated": "2026-12-12 21:36:24"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0D32557F88AD1005",
@@ -2409,11 +2409,11 @@
           "name": "Snickers iced coffee",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179666918602648.png",
-          "stock": 1,
+          "stock": 6,
           "capacity": 5,
-          "fill_pct": 20,
+          "fill_pct": 120,
           "stock_warning": 0,
-          "stock_updated": "2026-12-12 10:13:30"
+          "stock_updated": "2026-12-17 09:28:39"
         },
         {
           "skuid": "S0B325C4F27731005",

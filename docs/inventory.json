@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:52:10Z",
+  "updated": "2026-12-17T11:27:53Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -366,11 +366,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 15,
+          "stock": 13,
           "capacity": 5,
-          "fill_pct": 300,
+          "fill_pct": 260,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 21:30:14"
+          "stock_updated": "2026-12-16 23:29:51"
         },
         {
           "skuid": "S0B2BAC9D24491002",
@@ -859,11 +859,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 3,
+          "stock": 2,
           "capacity": 5,
-          "fill_pct": 60,
+          "fill_pct": 40,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 23:23:07"
+          "stock_updated": "2026-12-16 23:29:30"
         },
         {
           "skuid": "S0B246944E4051007",

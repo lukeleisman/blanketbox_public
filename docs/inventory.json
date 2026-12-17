@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:30:40Z",
+  "updated": "2026-12-17T04:52:10Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -1328,11 +1328,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173634873565999.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 88,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:55:17"
+          "stock_updated": "2026-12-16 20:08:31"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -1364,11 +1364,11 @@
           "name": "Fairlife Vanilla Protein",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000535/platgoods/a743c6ae-ae17-49ee-a05c-3438581609f1.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:55:17"
+          "stock_updated": "2026-12-16 19:21:54"
         },
         {
           "skuid": "S0B246944E4F01003",
@@ -2325,11 +2325,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 9,
+          "stock": 8,
           "capacity": 13,
-          "fill_pct": 69,
+          "fill_pct": 62,
           "stock_warning": 0,
-          "stock_updated": "2026-12-14 21:02:45"
+          "stock_updated": "2026-12-16 17:46:19"
         },
         {
           "skuid": "S0B2BAC9D24491002",

@@ -8132,3 +8132,8 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-18T06:16:40Z,16213,haven,TheHaven#2-cooler,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.67,11,10,-1
 2026-12-18T06:16:40Z,16213,haven,TheHaven#2-cooler,S0B27699FEA161007,024100123223,Cheez It Original,2.67,9,8,-1
 2026-12-18T06:16:40Z,16213,haven,TheHaven#2-cooler,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.67,10,9,-1
+2026-12-18T13:10:57Z,129111,philly,Philly TrueCooler II,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.67,1,0,-1
+2026-12-18T13:10:57Z,129111,philly,Philly TrueCooler II,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.67,13,12,-1
+2026-12-18T13:10:57Z,129111,philly,Philly TrueCooler II,S0B246944E5841006,889392000313,Celsius Orange,3.57,3,1,-2
+2026-12-18T13:10:57Z,16213,haven,TheHaven#2-cooler,S0B2D055ACE44100B,1162002198,Fairlife Core Power - Strawberry (26g Complete Protein),5.27,2,0,-2
+2026-12-18T13:10:57Z,16213,haven,TheHaven#2-cooler,S0B246944E4EB1007,889392010145,Celsius Kiwi Guava,3.57,6,5,-1

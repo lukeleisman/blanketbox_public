@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:16:40Z",
+  "updated": "2026-12-18T13:10:57Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -1198,8 +1198,8 @@
       "machine_name": "Philly TrueCooler II",
       "address": "4200 Ludlow St, Philadelphia PA, 19104",
       "total_skus": 53,
-      "in_stock": 49,
-      "out_of_stock": 4,
+      "in_stock": 48,
+      "out_of_stock": 5,
       "low_stock": 0,
       "products": [
         {
@@ -1268,11 +1268,11 @@
           "name": "Celsius Orange",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176852826423823.png",
-          "stock": 3,
+          "stock": 1,
           "capacity": 6,
-          "fill_pct": 50,
+          "fill_pct": 17,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 08:14:25"
+          "stock_updated": "2026-12-18 06:44:09"
         },
         {
           "skuid": "S0B2C6BE9F76D100A",
@@ -1544,11 +1544,11 @@
           "name": "M&M'S, Peanut Milk Chocolate Candy",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964102564.jpg",
-          "stock": 1,
+          "stock": 0,
           "capacity": 1,
-          "fill_pct": 100,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:38:08"
+          "stock_updated": "2026-12-18 00:21:59"
         },
         {
           "skuid": "S0B246944DEF51002",
@@ -1724,11 +1724,11 @@
           "name": "Snickers Candy Bar",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594781894587.jpg",
-          "stock": 13,
+          "stock": 12,
           "capacity": 13,
-          "fill_pct": 100,
+          "fill_pct": 92,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:55:17"
+          "stock_updated": "2026-12-18 00:21:59"
         },
         {
           "skuid": "S0B30D3F4D5051001",
@@ -1847,8 +1847,8 @@
       "machine_name": "TheHaven#2-cooler",
       "address": "1000 Terrain St, Malvern, PA 19355",
       "total_skus": 54,
-      "in_stock": 49,
-      "out_of_stock": 5,
+      "in_stock": 48,
+      "out_of_stock": 6,
       "low_stock": 0,
       "products": [
         {
@@ -1917,11 +1917,11 @@
           "name": "Celsius Kiwi Guava",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/mergoods/1633372949844.jpeg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 09:31:48"
+          "stock_updated": "2026-12-18 06:08:07"
         },
         {
           "skuid": "S0B27699FEA161007",
@@ -2025,11 +2025,11 @@
           "name": "Fairlife Core Power - Strawberry (26g Complete Protein)",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175859439715951.png",
-          "stock": 2,
+          "stock": 0,
           "capacity": 2,
-          "fill_pct": 100,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-11-02 12:18:34"
+          "stock_updated": "2026-12-18 06:08:07"
         },
         {
           "skuid": "S0B3052F2BFF3100A",

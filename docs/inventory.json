@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:10:57Z",
+  "updated": "2026-12-18T18:16:32Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -739,11 +739,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 10,
+          "stock": 9,
           "capacity": 16,
-          "fill_pct": 62,
+          "fill_pct": 56,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 10:49:56"
+          "stock_updated": "2026-12-18 11:02:15"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -763,11 +763,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 14,
+          "stock": 13,
           "capacity": 26,
-          "fill_pct": 54,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 17:13:47"
+          "stock_updated": "2026-12-18 10:42:48"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -1352,11 +1352,11 @@
           "name": "Fairlife Nutrition Plan 30g High Quality Protein",
           "price": 5.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175432756797186.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 6,
-          "fill_pct": 67,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 16:20:27"
+          "stock_updated": "2026-12-18 09:23:59"
         },
         {
           "skuid": "S0B2FECB8B02B1009",
@@ -1847,8 +1847,8 @@
       "machine_name": "TheHaven#2-cooler",
       "address": "1000 Terrain St, Malvern, PA 19355",
       "total_skus": 54,
-      "in_stock": 48,
-      "out_of_stock": 6,
+      "in_stock": 47,
+      "out_of_stock": 7,
       "low_stock": 0,
       "products": [
         {
@@ -1917,11 +1917,11 @@
           "name": "Celsius Kiwi Guava",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/mergoods/1633372949844.jpeg",
-          "stock": 5,
+          "stock": 3,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 06:08:07"
+          "stock_updated": "2026-12-18 08:55:41"
         },
         {
           "skuid": "S0B27699FEA161007",
@@ -2073,11 +2073,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 1,
+          "stock": 0,
           "capacity": 4,
-          "fill_pct": 25,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 09:25:19"
+          "stock_updated": "2026-12-18 07:56:19"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -2277,11 +2277,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 3,
-          "fill_pct": 200,
+          "fill_pct": 167,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 10:11:35"
+          "stock_updated": "2026-12-18 08:33:05"
         },
         {
           "skuid": "S0B27699FED6C1005",

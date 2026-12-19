@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:30:26Z",
+  "updated": "2026-12-19T20:28:34Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -282,11 +282,11 @@
           "name": "M&M'S, Peanut Milk Chocolate Candy",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964102564.jpg",
-          "stock": 11,
+          "stock": 10,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-10 18:43:45"
+          "stock_updated": "2026-12-19 12:18:23"
         },
         {
           "skuid": "S0B29439727A41005",
@@ -633,8 +633,8 @@
       "machine_name": "333 North Broad Cooler",
       "address": "333 N Broad St, Doylestown, PA 18901",
       "total_skus": 46,
-      "in_stock": 25,
-      "out_of_stock": 21,
+      "in_stock": 24,
+      "out_of_stock": 22,
       "low_stock": 0,
       "products": [
         {
@@ -775,11 +775,11 @@
           "name": "Fair Life Core Power 26g Vanilla Protein Shake",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175840475987435.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 4,
-          "fill_pct": 75,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-10 18:49:36"
+          "stock_updated": "2026-12-19 13:16:42"
         },
         {
           "skuid": "S0B2D055ACE44100B",
@@ -859,11 +859,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 1,
+          "stock": 0,
           "capacity": 5,
-          "fill_pct": 20,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 22:15:33"
+          "stock_updated": "2026-12-19 14:22:29"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -2265,11 +2265,11 @@
           "name": "MONSTER ENERGY ULTRA BLUE HAWAIIAN",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17463835125505.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 6,
-          "fill_pct": 67,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 08:38:00"
+          "stock_updated": "2026-12-19 12:26:10"
         },
         {
           "skuid": "S0B246944DEFB1003",

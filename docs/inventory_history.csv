@@ -8173,3 +8173,7 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-19T17:30:26Z,16214,doylestown,333 North Broad Cooler,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.67,13,12,-1
 2026-12-19T17:30:26Z,15520,mckinley,mHUBPrototypingShop,S0C32563DE8361008,F0C32563DE8361006,XTC-3D,21.96,4,3,-1
 2026-12-19T17:30:26Z,15520,mckinley,mHUBPrototypingShop,S0B2EE523C358100C,5895,mHUB Robot Remote Add-On,20.0,2,0,-2
+2026-12-19T20:28:34Z,15519,doylestown,333 North Broad Ambient,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.67,11,10,-1
+2026-12-19T20:28:34Z,16214,doylestown,333 North Broad Cooler,S0B2C85783CD31007,1162002196,Fair Life Core Power 26g Vanilla Protein Shake,5.27,3,2,-1
+2026-12-19T20:28:34Z,16214,doylestown,333 North Broad Cooler,S0B246944E4141002,052000328684,Gatorade Lemon Lime,3.27,1,0,-1
+2026-12-19T20:28:34Z,16213,haven,TheHaven#2-cooler,S0B30CDD32EDA1003,070847898245,MONSTER ENERGY ULTRA BLUE HAWAIIAN,4.37,4,3,-1

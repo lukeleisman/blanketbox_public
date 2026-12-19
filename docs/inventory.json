@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:53:20Z",
+  "updated": "2026-12-19T12:57:49Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -1847,8 +1847,8 @@
       "machine_name": "TheHaven#2-cooler",
       "address": "1000 Terrain St, Malvern, PA 19355",
       "total_skus": 54,
-      "in_stock": 47,
-      "out_of_stock": 7,
+      "in_stock": 46,
+      "out_of_stock": 8,
       "low_stock": 0,
       "products": [
         {
@@ -2349,11 +2349,11 @@
           "name": "Powerade Zero Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172366735251318.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 6,
-          "fill_pct": 50,
+          "fill_pct": 33,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 09:28:39"
+          "stock_updated": "2026-12-19 01:20:04"
         },
         {
           "skuid": "S0B2F6194A055100A",
@@ -2385,11 +2385,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 3,
-          "fill_pct": 133,
+          "fill_pct": 100,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 09:28:39"
+          "stock_updated": "2026-12-19 01:20:04"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -2433,11 +2433,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 1,
+          "stock": 0,
           "capacity": 4,
-          "fill_pct": 25,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 07:16:13"
+          "stock_updated": "2026-12-19 01:20:04"
         },
         {
           "skuid": "S0B30CDD73C721000",

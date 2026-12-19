@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:30:16Z",
+  "updated": "2026-12-19T06:53:20Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -979,11 +979,11 @@
           "name": "Monster Ultra Fantasy Ruby Red 500ml",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178488332087637.png",
-          "stock": 10,
+          "stock": 9,
           "capacity": 11,
-          "fill_pct": 91,
+          "fill_pct": 82,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 15:25:48"
+          "stock_updated": "2026-12-18 20:36:38"
         },
         {
           "skuid": "S0B27699FED6C1005",
@@ -1256,11 +1256,11 @@
           "name": "Canada Dry Ginger Ale",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175847239862745.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:38:08"
+          "stock_updated": "2026-12-18 20:40:13"
         },
         {
           "skuid": "S0B246944E5841006",
@@ -1304,11 +1304,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 11,
+          "stock": 9,
           "capacity": 14,
-          "fill_pct": 79,
+          "fill_pct": 64,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 16:35:00"
+          "stock_updated": "2026-12-18 20:36:13"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -1712,11 +1712,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 7,
+          "stock": 5,
           "capacity": 11,
-          "fill_pct": 64,
+          "fill_pct": 45,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 18:29:06"
+          "stock_updated": "2026-12-18 19:43:10"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -1929,11 +1929,11 @@
           "name": "Cheez It Original",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173254819896872.png",
-          "stock": 8,
+          "stock": 6,
           "capacity": 11,
-          "fill_pct": 73,
+          "fill_pct": 55,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 19:51:32"
+          "stock_updated": "2026-12-18 23:15:22"
         },
         {
           "skuid": "S0D32558315051001",
@@ -1941,11 +1941,11 @@
           "name": "Chips Ahoy 4 pack",
           "price": 5.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179666941848351.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 5,
-          "fill_pct": 60,
+          "fill_pct": 40,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 21:05:51"
+          "stock_updated": "2026-12-18 23:15:22"
         },
         {
           "skuid": "S0B2FECA70BC81000",

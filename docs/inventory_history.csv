@@ -8154,3 +8154,8 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-18T22:17:24Z,16213,haven,TheHaven#2-cooler,S0B2EB7FF1C0F1007,01275900,Brisk Iced Tea,2.67,8,7,-1
 2026-12-18T22:17:24Z,16213,haven,TheHaven#2-cooler,S0B246944E3D51001,044000047009,Oreo Cookies-Sleeve Pack,2.67,13,12,-1
 2026-12-18T22:17:24Z,16213,haven,TheHaven#2-cooler,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.67,9,8,-1
+2026-12-19T01:30:16Z,15519,doylestown,333 North Broad Ambient,S0B246944E3C2100B,040000001607,Skittles Original Candy,2.67,3,2,-1
+2026-12-19T01:30:16Z,129111,philly,Philly TrueCooler II,S0B246944E3B71005,03444009,REESE'S Peanut Butter 2 Cups,2.67,9,7,-2
+2026-12-19T01:30:16Z,129111,philly,Philly TrueCooler II,S0B246944DEAE1000,04963406,Coca-Cola 12oz can,2.67,12,11,-1
+2026-12-19T01:30:16Z,129111,philly,Philly TrueCooler II,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.67,12,11,-1
+2026-12-19T01:30:16Z,129111,philly,Philly TrueCooler II,S0B2BDB1580711003,400000051,Starburst original,2.67,4,3,-1

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:28:34Z",
+  "updated": "2026-12-19T23:22:34Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -1352,11 +1352,11 @@
           "name": "Fairlife Nutrition Plan 30g High Quality Protein",
           "price": 5.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175432756797186.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 6,
-          "fill_pct": 50,
+          "fill_pct": 33,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 09:23:59"
+          "stock_updated": "2026-12-19 15:18:14"
         },
         {
           "skuid": "S0B2FECB8B02B1009",
@@ -1712,11 +1712,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 5,
+          "stock": 3,
           "capacity": 11,
-          "fill_pct": 45,
+          "fill_pct": 27,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 19:43:10"
+          "stock_updated": "2026-12-19 15:04:44"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -1847,8 +1847,8 @@
       "machine_name": "TheHaven#2-cooler",
       "address": "1000 Terrain St, Malvern, PA 19355",
       "total_skus": 54,
-      "in_stock": 46,
-      "out_of_stock": 8,
+      "in_stock": 45,
+      "out_of_stock": 9,
       "low_stock": 0,
       "products": [
         {
@@ -2013,11 +2013,11 @@
           "name": "Fair Life Core Power 26g Vanilla Protein Shake",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175840475987435.png",
-          "stock": 1,
+          "stock": 0,
           "capacity": 3,
-          "fill_pct": 33,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-15 11:10:09"
+          "stock_updated": "2026-12-19 16:37:38"
         },
         {
           "skuid": "S0B2D055ACE44100B",
@@ -2181,11 +2181,11 @@
           "name": "Kit Kat King Size",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176394279988812.png",
-          "stock": 8,
+          "stock": 6,
           "capacity": 10,
-          "fill_pct": 80,
+          "fill_pct": 60,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 09:28:39"
+          "stock_updated": "2026-12-19 15:52:05"
         },
         {
           "skuid": "S0B30B2FAEB911000",
@@ -2325,11 +2325,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 12,
+          "stock": 11,
           "capacity": 13,
-          "fill_pct": 92,
+          "fill_pct": 85,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 14:18:44"
+          "stock_updated": "2026-12-19 16:37:38"
         },
         {
           "skuid": "S0B2BAC9D24491002",
@@ -2349,11 +2349,11 @@
           "name": "Powerade Zero Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172366735251318.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 6,
-          "fill_pct": 33,
+          "fill_pct": 17,
           "stock_warning": 0,
-          "stock_updated": "2026-12-19 01:20:04"
+          "stock_updated": "2026-12-19 16:37:38"
         },
         {
           "skuid": "S0B2F6194A055100A",

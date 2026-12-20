@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:04:03Z",
+  "updated": "2026-12-20T19:28:12Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -1328,11 +1328,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173634873565999.png",
-          "stock": 7,
+          "stock": 4,
           "capacity": 8,
-          "fill_pct": 88,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 20:08:31"
+          "stock_updated": "2026-12-20 12:39:46"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -1388,11 +1388,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176135320494550.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 9,
-          "fill_pct": 78,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 14:55:50"
+          "stock_updated": "2026-12-20 10:52:02"
         },
         {
           "skuid": "S0B2BDAE8D5FB1006",
@@ -1676,11 +1676,11 @@
           "name": "Powerade Zero Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172366735251318.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:38:08"
+          "stock_updated": "2026-12-20 12:39:46"
         },
         {
           "skuid": "S0B2F6194A055100A",
@@ -1712,11 +1712,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 3,
+          "stock": 1,
           "capacity": 11,
-          "fill_pct": 27,
+          "fill_pct": 9,
           "stock_warning": 0,
-          "stock_updated": "2026-12-19 15:04:44"
+          "stock_updated": "2026-12-20 12:39:46"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -1847,8 +1847,8 @@
       "machine_name": "TheHaven#2-cooler",
       "address": "1000 Terrain St, Malvern, PA 19355",
       "total_skus": 54,
-      "in_stock": 45,
-      "out_of_stock": 9,
+      "in_stock": 44,
+      "out_of_stock": 10,
       "low_stock": 0,
       "products": [
         {
@@ -1965,11 +1965,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 7,
+          "stock": 6,
           "capacity": 8,
-          "fill_pct": 88,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 19:51:32"
+          "stock_updated": "2026-12-20 12:29:41"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -1989,11 +1989,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 3,
+          "stock": 2,
           "capacity": 9,
-          "fill_pct": 33,
+          "fill_pct": 22,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 17:00:04"
+          "stock_updated": "2026-12-20 13:05:46"
         },
         {
           "skuid": "S0B30016DFAA81002",
@@ -2301,11 +2301,11 @@
           "name": "Nesquick Chocolate Milk",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177833627923565.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 15:42:04"
+          "stock_updated": "2026-12-20 13:05:46"
         },
         {
           "skuid": "S0B25F6365FD11002",
@@ -2349,11 +2349,11 @@
           "name": "Powerade Zero Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172366735251318.png",
-          "stock": 1,
+          "stock": 0,
           "capacity": 6,
-          "fill_pct": 17,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-19 16:37:38"
+          "stock_updated": "2026-12-20 13:05:46"
         },
         {
           "skuid": "S0B2F6194A055100A",
@@ -2397,11 +2397,11 @@
           "name": "Snickers Candy Bar",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594781894587.jpg",
-          "stock": 8,
+          "stock": 7,
           "capacity": 3,
-          "fill_pct": 267,
+          "fill_pct": 233,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 15:42:04"
+          "stock_updated": "2026-12-20 12:29:41"
         },
         {
           "skuid": "S0D32557F88AD1005",
@@ -2662,11 +2662,11 @@
           "name": "Allex Non-stick Curved Tweezer",
           "price": 17.5,
           "image": "https://image-us.sandstar.com/images/goods/000332/platgoods/7dd4e40d-35d3-40f7-a4e7-0be259625bee.jpg",
-          "stock": 4,
+          "stock": 3,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-14 20:53:59"
+          "stock_updated": "2026-12-20 11:34:49"
         },
         {
           "skuid": "S0B2E96B27D89100B",

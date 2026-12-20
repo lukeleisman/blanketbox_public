@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:08:51Z",
+  "updated": "2026-12-20T08:36:21Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -30,11 +30,11 @@
           "name": "Betterway Toilet Paper Roll",
           "price": 3.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/4424820250404.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 88,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:06:58"
+          "stock_updated": "2026-12-19 22:01:27"
         },
         {
           "skuid": "S0B26D8C6EAF31008",
@@ -979,11 +979,11 @@
           "name": "Monster Ultra Fantasy Ruby Red 500ml",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178488332087637.png",
-          "stock": 9,
+          "stock": 8,
           "capacity": 11,
-          "fill_pct": 82,
+          "fill_pct": 73,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 20:36:38"
+          "stock_updated": "2026-12-19 21:04:44"
         },
         {
           "skuid": "S0B27699FED6C1005",
@@ -2073,11 +2073,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 0,
+          "stock": -1,
           "capacity": 4,
-          "fill_pct": 0,
+          "fill_pct": -25,
           "stock_warning": 0,
-          "stock_updated": "2026-12-18 07:56:19"
+          "stock_updated": "2026-12-20 02:12:50"
         },
         {
           "skuid": "S0B246944E4051007",

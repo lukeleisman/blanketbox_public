@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:28:29Z",
+  "updated": "2026-12-21T18:08:07Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -570,11 +570,11 @@
           "name": "TAKIS FUEGO HOT CHILI PEPPER AND LIME",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174645971192562.png",
-          "stock": 4,
+          "stock": 2,
           "capacity": 12,
-          "fill_pct": 33,
+          "fill_pct": 17,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:17:30"
+          "stock_updated": "2026-12-21 11:02:47"
         },
         {
           "skuid": "S0B248CF276E61007",
@@ -727,11 +727,11 @@
           "name": "Celsius Orange",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929064163545.jpg",
-          "stock": 0,
+          "stock": -1,
           "capacity": 0,
           "fill_pct": null,
           "stock_warning": 0,
-          "stock_updated": "2026-12-05 10:26:49"
+          "stock_updated": "2026-12-21 07:32:06"
         },
         {
           "skuid": "S0B246944DEAE1000",
@@ -763,11 +763,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 3,
+          "stock": 1,
           "capacity": 26,
-          "fill_pct": 12,
+          "fill_pct": 4,
           "stock_warning": 0,
-          "stock_updated": "2026-12-20 18:02:36"
+          "stock_updated": "2026-12-21 11:38:16"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -1316,11 +1316,11 @@
           "name": "Deer park water",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172866323536019.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 88,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:38:08"
+          "stock_updated": "2026-12-21 10:40:20"
         },
         {
           "skuid": "S0B246944E3EC1003",
@@ -1328,11 +1328,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173634873565999.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 8,
-          "fill_pct": 38,
+          "fill_pct": 25,
           "stock_warning": 0,
-          "stock_updated": "2026-12-20 18:45:14"
+          "stock_updated": "2026-12-21 07:01:57"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -1388,11 +1388,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176135320494550.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 9,
-          "fill_pct": 56,
+          "fill_pct": 44,
           "stock_warning": 0,
-          "stock_updated": "2026-12-20 17:02:44"
+          "stock_updated": "2026-12-21 11:22:12"
         },
         {
           "skuid": "S0B2BDAE8D5FB1006",
@@ -1424,11 +1424,11 @@
           "name": "Gatorade_Cool_Blue",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173685359821166.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:38:08"
+          "stock_updated": "2026-12-21 10:37:27"
         },
         {
           "skuid": "S0B3136541BC31004",
@@ -1484,11 +1484,11 @@
           "name": "Kit Kat King Size",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176394279988812.png",
-          "stock": 6,
+          "stock": 3,
           "capacity": 10,
-          "fill_pct": 60,
+          "fill_pct": 30,
           "stock_warning": 0,
-          "stock_updated": "2026-12-20 20:26:50"
+          "stock_updated": "2026-12-21 11:22:12"
         },
         {
           "skuid": "S0B30B6667CA71002",
@@ -1676,11 +1676,11 @@
           "name": "Powerade Zero Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172366735251318.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-20 12:39:46"
+          "stock_updated": "2026-12-21 07:01:57"
         },
         {
           "skuid": "S0B2F6194A055100A",
@@ -1700,11 +1700,11 @@
           "name": "Powerade Zero Mixed Berry 20floz",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176048132401919.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 5,
-          "fill_pct": 80,
+          "fill_pct": 60,
           "stock_warning": 0,
-          "stock_updated": "2026-12-17 23:20:51"
+          "stock_updated": "2026-12-21 07:01:57"
         },
         {
           "skuid": "S0B246944E3B71005",

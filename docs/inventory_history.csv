@@ -8201,3 +8201,12 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-20T22:42:12Z,16214,doylestown,333 North Broad Cooler,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.67,12,4,-8
 2026-12-20T22:42:12Z,129111,philly,Philly TrueCooler II,S0B2BDB1580711003,400000051,Starburst original,2.67,3,2,-1
 2026-12-20T22:42:12Z,129111,philly,Philly TrueCooler II,S0B2BDB15D6F41005,040000009702,Starburst Fave Reds,2.67,0,-1,-1
+2026-12-21T01:51:42Z,15519,doylestown,333 North Broad Ambient,S0B30CDD5FE8E1006,040000595373,Snickers Pecan,2.67,3,2,-1
+2026-12-21T01:51:42Z,16214,doylestown,333 North Broad Cooler,S0B246944DEAE1000,04963406,Coca-Cola 12oz can,2.67,5,4,-1
+2026-12-21T01:51:42Z,16214,doylestown,333 North Broad Cooler,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.67,4,3,-1
+2026-12-21T01:51:42Z,16214,doylestown,333 North Broad Cooler,S0B3052F2BFF3100A,811620022118,Fairlife Nutrition Plan 30g High Quality Protein,5.27,4,3,-1
+2026-12-21T01:51:42Z,129111,philly,Philly TrueCooler II,S0B246944E64D1000,03422900,Kit Kat King Size,2.67,9,7,-2
+2026-12-21T01:51:42Z,129111,philly,Philly TrueCooler II,S0B2C6BE9F76D100A,2410012261,Cheez-It 1.5 oz,2.67,7,6,-1
+2026-12-21T01:51:42Z,129111,philly,Philly TrueCooler II,S0B2EB7FF1C0F1007,01275900,Brisk Iced Tea,2.67,8,7,-1
+2026-12-21T01:51:42Z,129111,philly,Philly TrueCooler II,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.67,4,3,-1
+2026-12-21T01:51:42Z,129111,philly,Philly TrueCooler II,S0B246944E40F1008,052000328660,Gatorade Fruit Punch,3.27,6,5,-1

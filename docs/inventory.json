@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:24:07Z",
+  "updated": "2026-12-22T15:13:33Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -715,11 +715,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 21,
+          "stock": 20,
           "capacity": 21,
-          "fill_pct": 100,
+          "fill_pct": 95,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-22 08:45:44"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -739,11 +739,11 @@
           "name": "Monster Zero Sugar Guava",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473811426492.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-22 05:24:48"
         },
         {
           "skuid": "S0B300263EBDF1004",
@@ -895,11 +895,11 @@
           "name": "York Peppermint Patties - Snack Size",
           "price": 0.77,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179181936982714.png",
-          "stock": 163,
+          "stock": 162,
           "capacity": 163,
-          "fill_pct": 100,
+          "fill_pct": 99,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-22 08:10:35"
         }
       ]
     },
@@ -1460,11 +1460,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 4.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-16 11:38:08"
+          "stock_updated": "2026-12-22 08:16:13"
         },
         {
           "skuid": "S0B2BDB15D6F41005",
@@ -1701,11 +1701,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 8,
+          "stock": 6,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-22 04:14:02"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -2121,11 +2121,11 @@
           "name": "That's it. Apple + strawberry",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174646827552967.png",
-          "stock": 19,
+          "stock": 18,
           "capacity": 19,
-          "fill_pct": 100,
+          "fill_pct": 95,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-22 04:14:02"
         },
         {
           "skuid": "S0B246944E3DB1006",

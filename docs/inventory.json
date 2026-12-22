@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:13:33Z",
+  "updated": "2026-12-22T20:58:19Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -583,11 +583,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 18,
+          "stock": 17,
           "capacity": 18,
-          "fill_pct": 100,
+          "fill_pct": 94,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-22 10:57:58"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -607,11 +607,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 31,
+          "stock": 30,
           "capacity": 31,
-          "fill_pct": 100,
+          "fill_pct": 97,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-22 12:36:07"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -910,8 +910,8 @@
       "machine_name": "Philly TrueCooler II",
       "address": "4200 Ludlow St, Philadelphia PA, 19104",
       "total_skus": 53,
-      "in_stock": 46,
-      "out_of_stock": 7,
+      "in_stock": 45,
+      "out_of_stock": 8,
       "low_stock": 0,
       "products": [
         {
@@ -1064,11 +1064,11 @@
           "name": "Fairlife Nutrition Plan 30g High Quality Protein",
           "price": 5.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175432756797186.png",
-          "stock": 2,
+          "stock": 0,
           "capacity": 6,
-          "fill_pct": 33,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-19 15:18:14"
+          "stock_updated": "2026-12-22 09:18:31"
         },
         {
           "skuid": "S0B2FECB8B02B1009",
@@ -1244,11 +1244,11 @@
           "name": "Lunchables",
           "price": 4.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179666975823357.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 4,
-          "fill_pct": 50,
+          "fill_pct": 25,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 22:58:47"
+          "stock_updated": "2026-12-22 11:22:17"
         },
         {
           "skuid": "S0B246944E19E1000",
@@ -1749,11 +1749,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063790629.jpg",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-22 14:22:40"
         },
         {
           "skuid": "S0B246944E4141002",
@@ -1785,11 +1785,11 @@
           "name": "Goldfish Cheddar",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172165768291916.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 3,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-22 10:05:32"
         },
         {
           "skuid": "S0C325585C40A1007",
@@ -1869,11 +1869,11 @@
           "name": "M&M'S, Peanut Milk Chocolate Candy",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964102564.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-22 14:39:05"
         },
         {
           "skuid": "S0B32A0291D171003",
@@ -1905,11 +1905,11 @@
           "name": "Monster Energy",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703603228.jpg",
-          "stock": 8,
+          "stock": 7,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 88,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-22 14:39:05"
         },
         {
           "skuid": "S0B30CDD32EDA1003",
@@ -1977,11 +1977,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 9,
+          "stock": 8,
           "capacity": 9,
-          "fill_pct": 100,
+          "fill_pct": 89,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-22 14:39:05"
         },
         {
           "skuid": "S0B2BAC9D24491002",

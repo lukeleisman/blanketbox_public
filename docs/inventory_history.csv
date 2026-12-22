@@ -8321,3 +8321,12 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-22T15:13:33Z,129111,philly,Philly TrueCooler II,S0B246944E4B51008,012000813313,Starbucks_Frappuccino_Vanilla,4.5,6,5,-1
 2026-12-22T15:13:33Z,16213,haven,TheHaven#2-cooler,S0B246944DEAE1000,04963406,Coca-Cola 12oz can,2.67,8,6,-2
 2026-12-22T15:13:33Z,16213,haven,TheHaven#2-cooler,S0D325C532D441008,850397004996,That's it. Apple + strawberry,2.67,19,18,-1
+2026-12-22T20:58:19Z,16214,doylestown,333 North Broad Cooler,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.67,31,30,-1
+2026-12-22T20:58:19Z,16214,doylestown,333 North Broad Cooler,S0B246944DEAE1000,04963406,Coca-Cola 12oz can,2.67,18,17,-1
+2026-12-22T20:58:19Z,129111,philly,Philly TrueCooler II,S0D32558844D11008,044700361139,Lunchables,4.5,2,1,-1
+2026-12-22T20:58:19Z,129111,philly,Philly TrueCooler II,S0B3052F2BFF3100A,811620022118,Fairlife Nutrition Plan 30g High Quality Protein,5.25,2,0,-2
+2026-12-22T20:58:19Z,16213,haven,TheHaven#2-cooler,S0B246944DEF51002,070847811169,Monster Energy,4.37,8,7,-1
+2026-12-22T20:58:19Z,16213,haven,TheHaven#2-cooler,S0B246944E40F1008,052000328660,Gatorade Fruit Punch,3.27,5,4,-1
+2026-12-22T20:58:19Z,16213,haven,TheHaven#2-cooler,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.67,6,5,-1
+2026-12-22T20:58:19Z,16213,haven,TheHaven#2-cooler,S0B246944E3D51001,044000047009,Oreo Cookies-Sleeve Pack,2.67,9,8,-1
+2026-12-22T20:58:19Z,16213,haven,TheHaven#2-cooler,S0B2FE7209DA61003,014100077602,Goldfish Cheddar,2.67,3,2,-1

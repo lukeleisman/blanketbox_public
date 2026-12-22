@@ -8229,3 +8229,11 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-21T18:08:07Z,129111,philly,Philly TrueCooler II,S0B2F619342CA1009,049000056433,Powerade Zero Fruit Punch,3.27,5,4,-1
 2026-12-21T18:08:07Z,129111,philly,Philly TrueCooler II,S0B246944E4051007,052000324815,Gatorade_Cool_Blue,3.27,5,4,-1
 2026-12-21T18:08:07Z,129111,philly,Philly TrueCooler II,S0B246944E40F1008,052000328660,Gatorade Fruit Punch,3.27,5,4,-1
+2026-12-22T00:56:42Z,15519,doylestown,333 North Broad Ambient,S0B246944E3C2100B,040000001607,Skittles Original Candy,2.67,2,1,-1
+2026-12-22T00:56:42Z,15519,doylestown,333 North Broad Ambient,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.67,8,7,-1
+2026-12-22T00:56:42Z,129111,philly,Philly TrueCooler II,S0B246944E64D1000,03422900,Kit Kat King Size,2.67,3,2,-1
+2026-12-22T00:56:42Z,129111,philly,Philly TrueCooler II,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.67,2,0,-2
+2026-12-22T00:56:42Z,129111,philly,Philly TrueCooler II,S0B246944E40F1008,052000328660,Gatorade Fruit Punch,3.27,4,3,-1
+2026-12-22T00:56:42Z,16213,haven,TheHaven#2-cooler,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.67,10,9,-1
+2026-12-22T00:56:42Z,16213,haven,TheHaven#2-cooler,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.67,6,5,-1
+2026-12-22T00:56:42Z,15520,mckinley,mHUBPrototypingShop,S0D325640963B1008,F0D325640963B1006,Nail Clippers,22.8,5,4,-1

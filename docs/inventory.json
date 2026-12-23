@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:33:04Z",
+  "updated": "2026-12-23T21:06:05Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -547,11 +547,11 @@
           "name": "Celsius Grape",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174721875268245.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-23 14:04:56"
         },
         {
           "skuid": "S0B246944E4EB1007",
@@ -607,11 +607,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 30,
+          "stock": 28,
           "capacity": 31,
-          "fill_pct": 97,
+          "fill_pct": 90,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 12:36:07"
+          "stock_updated": "2026-12-23 14:13:31"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -667,11 +667,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 8,
-          "fill_pct": 75,
+          "fill_pct": 62,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 22:24:25"
+          "stock_updated": "2026-12-23 13:29:15"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -715,11 +715,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 20,
+          "stock": 19,
           "capacity": 21,
-          "fill_pct": 95,
+          "fill_pct": 90,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 08:45:44"
+          "stock_updated": "2026-12-23 14:26:29"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -1112,11 +1112,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-23 12:25:41"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -1845,11 +1845,11 @@
           "name": "Miss Vickie\u2019s Spicy Dill Pickle",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176790817154059.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 4,
-          "fill_pct": 100,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-23 10:20:30"
         },
         {
           "skuid": "S0B246944DEF51002",
@@ -2025,11 +2025,11 @@
           "name": "Solely Fruit Jerky",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000821/platgoods/7e26c262-1d8d-4e89-b245-cdfe1811b188.jpg",
-          "stock": 10,
+          "stock": 8,
           "capacity": 10,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-23 10:20:30"
         },
         {
           "skuid": "S0B273E97D6C2100B",

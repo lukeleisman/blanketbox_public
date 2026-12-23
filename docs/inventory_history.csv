@@ -8370,3 +8370,10 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-23T15:33:04Z,16213,haven,TheHaven#2-cooler,S0B2D0552D8121008,8939200091,Celsius Grape,3.57,6,5,-1
 2026-12-23T15:33:04Z,16213,haven,TheHaven#2-cooler,S0B246944E4141002,052000328684,Gatorade Lemon Lime,3.27,6,5,-1
 2026-12-23T15:33:04Z,16213,haven,TheHaven#2-cooler,S0B246944E64D1000,03422900,Kit Kat King Size,2.67,10,9,-1
+2026-12-23T21:06:05Z,16214,doylestown,333 North Broad Cooler,S0B246944DEFB1003,070847012474,Monster Energy Zerosugar,4.37,20,19,-1
+2026-12-23T21:06:05Z,16214,doylestown,333 North Broad Cooler,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.67,30,28,-2
+2026-12-23T21:06:05Z,16214,doylestown,333 North Broad Cooler,S0B2D0552D8121008,8939200091,Celsius Grape,3.57,6,5,-1
+2026-12-23T21:06:05Z,16214,doylestown,333 North Broad Cooler,S0B246944E4141002,052000328684,Gatorade Lemon Lime,3.27,6,5,-1
+2026-12-23T21:06:05Z,129111,philly,Philly TrueCooler II,S0B246944E4141002,052000328684,Gatorade Lemon Lime,3.27,5,4,-1
+2026-12-23T21:06:05Z,16213,haven,TheHaven#2-cooler,S0B325C4F27731005,850052997113,Solely Fruit Jerky,3.57,10,8,-2
+2026-12-23T21:06:05Z,16213,haven,TheHaven#2-cooler,S0D32A02900B21004,028400778855,Miss Vickie’s Spicy Dill Pickle,2.67,4,3,-1

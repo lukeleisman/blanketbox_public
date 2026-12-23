@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:13:10Z",
+  "updated": "2026-12-23T07:39:40Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -499,11 +499,11 @@
           "name": "12oz Canada Dry ginger ale",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473758801395.png",
-          "stock": 16,
+          "stock": 12,
           "capacity": 17,
-          "fill_pct": 94,
+          "fill_pct": 71,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:43:32"
+          "stock_updated": "2026-12-22 22:24:25"
         },
         {
           "skuid": "S0B2EB7FF1C0F1007",
@@ -667,11 +667,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 7,
+          "stock": 6,
           "capacity": 8,
-          "fill_pct": 88,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:43:32"
+          "stock_updated": "2026-12-22 22:24:25"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -775,11 +775,11 @@
           "name": "Powerade Zero Grape",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175799657047375.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-22 22:23:03"
         },
         {
           "skuid": "S0B2F61930CDF1009",
@@ -920,11 +920,11 @@
           "name": "BLACK FOREST GUMMY BEARS",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176296822267348.png",
-          "stock": 9,
+          "stock": 8,
           "capacity": 9,
-          "fill_pct": 100,
+          "fill_pct": 89,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-22 21:33:13"
         },
         {
           "skuid": "S0C329F6586401008",
@@ -1016,11 +1016,11 @@
           "name": "Cheez-It 1.5 oz",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17700948562425.png",
-          "stock": 15,
+          "stock": 14,
           "capacity": 15,
-          "fill_pct": 100,
+          "fill_pct": 93,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-22 19:17:53"
         },
         {
           "skuid": "S0B246944E6431007",
@@ -1184,11 +1184,11 @@
           "name": "Kim Nori Seaweed",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178965721524086.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-22 21:33:13"
         },
         {
           "skuid": "S0B246944E64D1000",
@@ -1208,11 +1208,11 @@
           "name": "Liquid D Mango",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178970499984960.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-23 01:32:34"
         },
         {
           "skuid": "S0B30B2FB9466100A",
@@ -1352,11 +1352,11 @@
           "name": "Pop Secret popcorn",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176806597220021.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-22 21:33:13"
         },
         {
           "skuid": "S0B2F619342CA1009",
@@ -1436,11 +1436,11 @@
           "name": "Starburst Fave Reds",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175355844746183.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 3,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-22 21:33:13"
         },
         {
           "skuid": "S0B2BDB1580711003",

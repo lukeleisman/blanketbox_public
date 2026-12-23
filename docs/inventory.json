@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:39:40Z",
+  "updated": "2026-12-23T15:33:04Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -1400,11 +1400,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 9,
+          "stock": 6,
           "capacity": 9,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-23 07:17:45"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -1605,11 +1605,11 @@
           "name": "Celsius Grape",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174721875268245.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-23 08:29:29"
         },
         {
           "skuid": "S0B246944E4EB1007",
@@ -1713,11 +1713,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-23 08:29:29"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -1785,11 +1785,11 @@
           "name": "Kit Kat King Size",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176394279988812.png",
-          "stock": 10,
+          "stock": 9,
           "capacity": 10,
-          "fill_pct": 100,
+          "fill_pct": 90,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-23 07:55:00"
         },
         {
           "skuid": "S0B30B2FB4C961001",
@@ -2049,11 +2049,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 15,
+          "stock": 14,
           "capacity": 15,
-          "fill_pct": 100,
+          "fill_pct": 93,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-23 07:55:00"
         },
         {
           "skuid": "S0B30CDD73C721000",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:06:05Z",
+  "updated": "2026-12-24T01:41:33Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -499,11 +499,11 @@
           "name": "12oz Canada Dry ginger ale",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473758801395.png",
-          "stock": 12,
+          "stock": 10,
           "capacity": 17,
-          "fill_pct": 71,
+          "fill_pct": 59,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 22:24:25"
+          "stock_updated": "2026-12-23 17:06:15"
         },
         {
           "skuid": "S0B2EB7FF1C0F1007",
@@ -631,11 +631,11 @@
           "name": "Fairlife Nutrition Plan 30g High Quality Protein",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177023836433496.png",
-          "stock": 9,
+          "stock": 8,
           "capacity": 9,
-          "fill_pct": 100,
+          "fill_pct": 89,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-23 19:06:41"
         },
         {
           "skuid": "S0B2FECB8B02B1009",
@@ -763,11 +763,11 @@
           "name": "Powerade Zero Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172366735251318.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 88,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-23 19:06:41"
         },
         {
           "skuid": "S0B2F6194A055100A",
@@ -787,11 +787,11 @@
           "name": "Powerade Zero Mixed Berry 20floz",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176048132401919.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-23 19:06:41"
         },
         {
           "skuid": "S0B31C557D3141005",
@@ -1004,11 +1004,11 @@
           "name": "Celsius Orange",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176852826423823.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 2,
-          "fill_pct": 100,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-23 15:50:04"
         },
         {
           "skuid": "S0B2C6BE9F76D100A",
@@ -1016,11 +1016,11 @@
           "name": "Cheez-It 1.5 oz",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17700948562425.png",
-          "stock": 14,
+          "stock": 13,
           "capacity": 15,
-          "fill_pct": 93,
+          "fill_pct": 87,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 19:17:53"
+          "stock_updated": "2026-12-23 16:38:04"
         },
         {
           "skuid": "S0B246944E6431007",
@@ -1100,11 +1100,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176135320494550.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 3,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-23 16:38:04"
         },
         {
           "skuid": "S0B246944E4141002",
@@ -1436,11 +1436,11 @@
           "name": "Starburst Fave Reds",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175355844746183.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 3,
-          "fill_pct": 67,
+          "fill_pct": 33,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 21:33:13"
+          "stock_updated": "2026-12-23 16:38:04"
         },
         {
           "skuid": "S0B2BDB1580711003",
@@ -1617,11 +1617,11 @@
           "name": "Celsius Kiwi Guava",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/mergoods/1633372949844.jpeg",
-          "stock": 3,
+          "stock": 2,
           "capacity": 3,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-23 16:39:16"
         },
         {
           "skuid": "S0B27699FEA161007",
@@ -1821,11 +1821,11 @@
           "name": "M&M'S, Peanut Milk Chocolate Candy",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964102564.jpg",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 14:39:05"
+          "stock_updated": "2026-12-23 16:25:55"
         },
         {
           "skuid": "S0B32A0291D171003",
@@ -2001,11 +2001,11 @@
           "name": "Snickers Candy Bar",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594781894587.jpg",
-          "stock": 4,
+          "stock": 3,
           "capacity": 4,
-          "fill_pct": 100,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-23 16:39:16"
         },
         {
           "skuid": "S0D32557F88AD1005",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:50:20Z",
+  "updated": "2026-12-24T21:03:23Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -66,11 +66,11 @@
           "name": "Boulder Canyon Classic Sea Salt",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176815729891954.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 01:15:05"
+          "stock_updated": "2026-12-24 12:59:46"
         },
         {
           "skuid": "S0B26D8C6EAF31008",
@@ -426,11 +426,11 @@
           "name": "Starburst original",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175337864986311.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-24 14:45:56"
         },
         {
           "skuid": "S0B246944E7241001",
@@ -499,11 +499,11 @@
           "name": "12oz Canada Dry ginger ale",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473758801395.png",
-          "stock": 9,
+          "stock": 8,
           "capacity": 17,
-          "fill_pct": 53,
+          "fill_pct": 47,
           "stock_warning": 0,
-          "stock_updated": "2026-12-24 04:08:11"
+          "stock_updated": "2026-12-24 13:03:03"
         },
         {
           "skuid": "S0B2EB7FF1C0F1007",
@@ -511,11 +511,11 @@
           "name": "Brisk Iced Tea",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176736539400427.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-24 13:32:00"
         },
         {
           "skuid": "S0B26D8C6EAF31008",
@@ -739,11 +739,11 @@
           "name": "Monster Zero Sugar Guava",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473811426492.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 7,
-          "fill_pct": 86,
+          "fill_pct": 71,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 05:24:48"
+          "stock_updated": "2026-12-24 13:03:03"
         },
         {
           "skuid": "S0B300263EBDF1004",
@@ -956,11 +956,11 @@
           "name": "Brisk Iced Tea",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176736539400427.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-24 12:12:48"
         },
         {
           "skuid": "S0B25FC5136E7100C",
@@ -1196,11 +1196,11 @@
           "name": "Kit Kat King Size",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176394279988812.png",
-          "stock": 12,
+          "stock": 11,
           "capacity": 12,
-          "fill_pct": 100,
+          "fill_pct": 92,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-24 12:12:48"
         },
         {
           "skuid": "S0B30B6667CA71002",
@@ -1340,11 +1340,11 @@
           "name": "Oreo Cookies-Sleeve Pack",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964237783.jpg",
-          "stock": 14,
+          "stock": 13,
           "capacity": 14,
-          "fill_pct": 100,
+          "fill_pct": 93,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-24 12:12:48"
         },
         {
           "skuid": "S0B2BAC9D24491002",
@@ -1400,11 +1400,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 9,
-          "fill_pct": 67,
+          "fill_pct": 56,
           "stock_warning": 0,
-          "stock_updated": "2026-12-23 07:17:45"
+          "stock_updated": "2026-12-24 12:12:48"
         },
         {
           "skuid": "S0B27699FEBCD1003",

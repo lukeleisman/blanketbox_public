@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:41:33Z",
+  "updated": "2026-12-24T08:21:59Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -42,11 +42,11 @@
           "name": "BLACK FOREST GUMMY BEARS",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176296822267348.png",
-          "stock": 10,
+          "stock": 9,
           "capacity": 10,
-          "fill_pct": 100,
+          "fill_pct": 90,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-23 20:10:29"
         },
         {
           "skuid": "S0C329F6586401008",
@@ -270,11 +270,11 @@
           "name": "Nature to go pcca",
           "price": 15.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178668062618012.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 2,
-          "fill_pct": 100,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-23 23:36:39"
         },
         {
           "skuid": "S0B26051286771004",
@@ -294,11 +294,11 @@
           "name": "NutellaGo",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174353094847726.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 88,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-23 20:10:29"
         },
         {
           "skuid": "S0B246944E3D51001",
@@ -1148,11 +1148,11 @@
           "name": "Hint Blackberry Water",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176315543748888.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 2,
-          "fill_pct": 100,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-23 21:32:01"
         },
         {
           "skuid": "S0B30F20FD8EC1002",
@@ -1689,11 +1689,11 @@
           "name": "Every daze Konjac",
           "price": 3.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178666881468049.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-24 02:13:20"
         },
         {
           "skuid": "S0B246944E40F1008",
@@ -2049,11 +2049,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 14,
+          "stock": 13,
           "capacity": 15,
-          "fill_pct": 93,
+          "fill_pct": 87,
           "stock_warning": 0,
-          "stock_updated": "2026-12-23 07:55:00"
+          "stock_updated": "2026-12-24 02:13:20"
         },
         {
           "skuid": "S0B30CDD73C721000",

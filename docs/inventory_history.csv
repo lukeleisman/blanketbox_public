@@ -8388,3 +8388,9 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-24T01:41:33Z,16213,haven,TheHaven#2-cooler,S0B246944E4EB1007,889392010145,Celsius Kiwi Guava,3.57,3,2,-1
 2026-12-24T01:41:33Z,16213,haven,TheHaven#2-cooler,S0B246944E19E1000,006ckhkp04,"M&M'S, Peanut Milk Chocolate Candy",2.67,5,4,-1
 2026-12-24T01:41:33Z,16213,haven,TheHaven#2-cooler,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.67,4,3,-1
+2026-12-24T08:21:59Z,15519,doylestown,333 North Broad Ambient,S0D329F3C4ED31002,041420080845,BLACK FOREST GUMMY BEARS,2.0,10,9,-1
+2026-12-24T08:21:59Z,15519,doylestown,333 North Broad Ambient,S0B25F6365FD11002,0980080005,NutellaGo,3.27,8,7,-1
+2026-12-24T08:21:59Z,15519,doylestown,333 North Broad Ambient,S0B30022234F81004,81011148,Nature to go pcca,15.0,2,1,-1
+2026-12-24T08:21:59Z,129111,philly,Philly TrueCooler II,S0B30F2100488100A,8473900030,Hint Blackberry Water,3.0,2,1,-1
+2026-12-24T08:21:59Z,16213,haven,TheHaven#2-cooler,S0B246944E4B51008,012000813313,Starbucks_Frappuccino_Vanilla,4.27,14,13,-1
+2026-12-24T08:21:59Z,16213,haven,TheHaven#2-cooler,S0B30016DFAA81002,84908896,Every daze Konjac,3.5,5,4,-1

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:16:15Z",
+  "updated": "2026-12-25T21:26:24Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -138,11 +138,11 @@
           "name": "Every daze Konjac",
           "price": 3.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178666881468049.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 5,
-          "fill_pct": 80,
+          "fill_pct": 60,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 01:15:05"
+          "stock_updated": "2026-12-25 15:00:28"
         },
         {
           "skuid": "S0B2FE7209DA61003",
@@ -162,11 +162,11 @@
           "name": "IQ Bar Chocolate Mint Chip",
           "price": 2.75,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17633311766684.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 4,
-          "fill_pct": 100,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-25 15:00:28"
         },
         {
           "skuid": "S0B2D11E008E11008",
@@ -450,11 +450,11 @@
           "name": "TAKIS FUEGO HOT CHILI PEPPER AND LIME",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174645971192562.png",
-          "stock": 18,
+          "stock": 17,
           "capacity": 18,
-          "fill_pct": 100,
+          "fill_pct": 94,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-25 11:44:30"
         },
         {
           "skuid": "S0B26862C16061008",
@@ -715,11 +715,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 19,
+          "stock": 18,
           "capacity": 21,
-          "fill_pct": 90,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-23 14:26:29"
+          "stock_updated": "2026-12-25 13:35:28"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -727,11 +727,11 @@
           "name": "Monster Ultra Fantasy Ruby Red 500ml",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178488332087637.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-25 12:23:12"
         },
         {
           "skuid": "S0B27699FED6C1005",
@@ -799,11 +799,11 @@
           "name": "Red Bull Pink Sugar Free",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17536444517188.png",
-          "stock": 12,
+          "stock": 10,
           "capacity": 12,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-25 15:15:38"
         },
         {
           "skuid": "S0B246944E4B51008",

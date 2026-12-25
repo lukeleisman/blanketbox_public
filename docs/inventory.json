@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:38:56Z",
+  "updated": "2026-12-25T16:16:15Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -30,11 +30,11 @@
           "name": "Betterway Toilet Paper Roll",
           "price": 3.25,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/4424820250404.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-25 09:46:49"
         },
         {
           "skuid": "S0D329F3C4ED31002",
@@ -739,11 +739,11 @@
           "name": "Monster Zero Sugar Guava",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473811426492.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 7,
-          "fill_pct": 71,
+          "fill_pct": 57,
           "stock_warning": 0,
-          "stock_updated": "2026-12-24 13:03:03"
+          "stock_updated": "2026-12-25 07:34:45"
         },
         {
           "skuid": "S0B300263EBDF1004",

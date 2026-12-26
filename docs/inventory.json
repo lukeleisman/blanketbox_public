@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T14:42:31Z",
+  "updated": "2026-12-26T19:17:36Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -715,11 +715,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 18,
+          "stock": 16,
           "capacity": 21,
-          "fill_pct": 86,
+          "fill_pct": 76,
           "stock_warning": 0,
-          "stock_updated": "2026-12-25 13:35:28"
+          "stock_updated": "2026-12-26 10:24:44"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -751,11 +751,11 @@
           "name": "Oikos Protein Shake Chocolate 12 oz",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175796271645448.png",
-          "stock": 10,
+          "stock": 9,
           "capacity": 12,
-          "fill_pct": 83,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-24 08:39:35"
+          "stock_updated": "2026-12-26 10:04:58"
         },
         {
           "skuid": "S0B2F619342CA1009",
@@ -1701,11 +1701,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063790629.jpg",
-          "stock": 4,
+          "stock": 3,
           "capacity": 5,
-          "fill_pct": 80,
+          "fill_pct": 60,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 14:22:40"
+          "stock_updated": "2026-12-26 11:19:15"
         },
         {
           "skuid": "S0B246944E4141002",
@@ -1965,11 +1965,11 @@
           "name": "Powerade Zero Grape",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175799657047375.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-26 11:19:15"
         },
         {
           "skuid": "S0B2F61930CDF1009",
@@ -1989,11 +1989,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-26 11:19:15"
         },
         {
           "skuid": "S0B27699FEBCD1003",

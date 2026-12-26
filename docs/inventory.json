@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:17:36Z",
+  "updated": "2026-12-26T22:56:14Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -90,11 +90,11 @@
           "name": "Cheetos minis",
           "price": 2.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176962123101930.png",
-          "stock": 12,
+          "stock": 11,
           "capacity": 12,
-          "fill_pct": 100,
+          "fill_pct": 92,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-26 15:17:21"
         },
         {
           "skuid": "S0B2C6BE9F76D100A",
@@ -174,11 +174,11 @@
           "name": "IQ Bar Chocolate Sea Salt",
           "price": 2.75,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176092402211332.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 2,
-          "fill_pct": 100,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-26 15:57:40"
         },
         {
           "skuid": "S0B246944E2B11004",
@@ -462,11 +462,11 @@
           "name": "That\u2019s It 1 Apple 12 Strawberries",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174594619337174.png",
-          "stock": 13,
+          "stock": 12,
           "capacity": 13,
-          "fill_pct": 100,
+          "fill_pct": 92,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-26 15:57:40"
         },
         {
           "skuid": "S0B27699FEBC61004",
@@ -547,11 +547,11 @@
           "name": "Celsius Grape",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174721875268245.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-23 14:04:56"
+          "stock_updated": "2026-12-26 15:05:03"
         },
         {
           "skuid": "S0B246944E4EB1007",

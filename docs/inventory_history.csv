@@ -8420,3 +8420,6 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-25T21:26:24Z,16214,doylestown,333 North Broad Cooler,S0B246944DEFB1003,070847012474,Monster Energy Zerosugar,4.37,19,18,-1
 2026-12-25T21:26:24Z,16214,doylestown,333 North Broad Cooler,S0B30F22A91B21006,5056784910085,Monster Ultra Fantasy Ruby Red 500ml,4.37,7,6,-1
 2026-12-25T21:26:24Z,16214,doylestown,333 North Broad Cooler,S0B31C557D3141005,611269003024,Red Bull Pink Sugar Free,3.27,12,10,-2
+2026-12-26T01:30:12Z,15519,doylestown,333 North Broad Ambient,S0C329F6935E01003,0028400010436,Miss Vickie’s,2.67,5,4,-1
+2026-12-26T01:30:12Z,15519,doylestown,333 North Broad Ambient,S0B329F675F331005,028400012553,Miss Vickie’s jalapeño,2.67,7,6,-1
+2026-12-26T01:30:12Z,16214,doylestown,333 North Broad Cooler,S0B27699FEE4D1004,078000001143,12oz Canada Dry ginger ale,2.67,8,7,-1

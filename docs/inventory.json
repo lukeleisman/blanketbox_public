@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:26:24Z",
+  "updated": "2026-12-26T01:30:12Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -234,11 +234,11 @@
           "name": "Miss Vickie\u2019s",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176004417678355.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-25 18:11:21"
         },
         {
           "skuid": "S0B329F675F331005",
@@ -246,11 +246,11 @@
           "name": "Miss Vickie\u2019s jalape\u00f1o",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178171049319466.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-25 18:11:21"
         },
         {
           "skuid": "S0D329F68076C100B",
@@ -499,11 +499,11 @@
           "name": "12oz Canada Dry ginger ale",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473758801395.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 17,
-          "fill_pct": 47,
+          "fill_pct": 41,
           "stock_warning": 0,
-          "stock_updated": "2026-12-24 13:03:03"
+          "stock_updated": "2026-12-25 18:10:37"
         },
         {
           "skuid": "S0B2EB7FF1C0F1007",

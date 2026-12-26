@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:30:12Z",
+  "updated": "2026-12-26T07:45:32Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -354,11 +354,11 @@
           "name": "Skittles Original Candy",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594963942772.jpg",
-          "stock": 8,
+          "stock": 7,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 88,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-25 22:58:21"
         },
         {
           "skuid": "S0B2BE0D01EC7100A",
@@ -474,11 +474,11 @@
           "name": "Wild Berry Skittles",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174196255228456.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 4,
-          "fill_pct": 100,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-25 22:58:21"
         }
       ]
     },
@@ -499,11 +499,11 @@
           "name": "12oz Canada Dry ginger ale",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473758801395.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 17,
-          "fill_pct": 41,
+          "fill_pct": 35,
           "stock_warning": 0,
-          "stock_updated": "2026-12-25 18:10:37"
+          "stock_updated": "2026-12-25 23:06:55"
         },
         {
           "skuid": "S0B2EB7FF1C0F1007",
@@ -1124,11 +1124,11 @@
           "name": "Gatorade_Cool_Blue",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173685359821166.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 5,
-          "fill_pct": 100,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2026-12-26 00:09:11"
         },
         {
           "skuid": "S0B2FE7209DA61003",

@@ -8460,3 +8460,14 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-27T20:55:42Z,16214,doylestown,333 North Broad Cooler,S0B2D0552D8121008,8939200091,Celsius Grape,3.57,4,3,-1
 2026-12-27T20:55:42Z,16214,doylestown,333 North Broad Cooler,S0B2A44D16D23100C,88939200170,Celsius Cherry Cola,3.57,1,0,-1
 2026-12-27T20:55:42Z,16214,doylestown,333 North Broad Cooler,S0B246944E5841006,889392000313,Celsius Orange,3.57,5,4,-1
+2026-12-28T00:41:29Z,15519,doylestown,333 North Broad Ambient,S0B27699FEBCD1003,040000424314,Snickers Candy Bar,2.67,12,11,-1
+2026-12-28T00:41:29Z,15519,doylestown,333 North Broad Ambient,S0B246944E7241001,070462431230,Swedish Fish,2.67,6,4,-2
+2026-12-28T00:41:29Z,15519,doylestown,333 North Broad Ambient,S0B2BDB14A2A7100A,402660,Sour Skittles,2.67,2,0,-2
+2026-12-28T00:41:29Z,15519,doylestown,333 North Broad Ambient,S0B2C6BE9F76D100A,2410012261,Cheez-It 1.5 oz,2.67,10,9,-1
+2026-12-28T00:41:29Z,15519,doylestown,333 North Broad Ambient,S0B2BAC9D24491002,F0B2BAC9D24491000,Pop Secret popcorn,2.0,7,6,-1
+2026-12-28T00:41:29Z,16214,doylestown,333 North Broad Cooler,S0B27699FEE4D1004,078000001143,12oz Canada Dry ginger ale,2.67,6,4,-2
+2026-12-28T00:41:29Z,16214,doylestown,333 North Broad Cooler,S0B246944E3EC1003,04965802,Diet Coke 12oz can,2.67,27,26,-1
+2026-12-28T00:41:29Z,16214,doylestown,333 North Broad Cooler,S0B2EB7FF1C0F1007,01275900,Brisk Iced Tea,2.67,6,5,-1
+2026-12-28T00:41:29Z,16214,doylestown,333 North Broad Cooler,S0B246944E4051007,052000324815,Gatorade_Cool_Blue,3.27,8,6,-2
+2026-12-28T00:41:29Z,16213,haven,TheHaven#2-cooler,S0B246944E4B51008,012000813313,Starbucks_Frappuccino_Vanilla,4.27,11,10,-1
+2026-12-28T00:41:29Z,16213,haven,TheHaven#2-cooler,S0B246944E40F1008,052000328660,Gatorade Fruit Punch,3.27,3,2,-1

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:11:20Z",
+  "updated": "2026-12-29T09:53:11Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -1112,11 +1112,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 4,
+          "stock": 3,
           "capacity": 5,
-          "fill_pct": 80,
+          "fill_pct": 60,
           "stock_warning": 0,
-          "stock_updated": "2026-12-23 12:25:41"
+          "stock_updated": "2026-12-28 20:52:47"
         },
         {
           "skuid": "S0B246944E4051007",

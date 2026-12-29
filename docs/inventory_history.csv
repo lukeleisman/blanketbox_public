@@ -8509,3 +8509,4 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-29T02:11:20Z,129111,philly,Philly TrueCooler II,S0B246944E40F1008,052000328660,Gatorade Fruit Punch,3.27,1,0,-1
 2026-12-29T02:11:20Z,129111,philly,Philly TrueCooler II,S0B2BDB15D6F41005,040000009702,Starburst Fave Reds,2.67,1,0,-1
 2026-12-29T02:11:20Z,129111,philly,Philly TrueCooler II,S0B2C6BE9F76D100A,2410012261,Cheez-It 1.5 oz,2.67,11,9,-2
+2026-12-29T09:53:11Z,129111,philly,Philly TrueCooler II,S0B246944E4141002,052000328684,Gatorade Lemon Lime,3.27,4,3,-1

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:44:39Z",
+  "updated": "2026-12-29T23:09:55Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -547,11 +547,11 @@
           "name": "Celsius Grape",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174721875268245.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 6,
-          "fill_pct": 33,
+          "fill_pct": 17,
           "stock_warning": 0,
-          "stock_updated": "2026-12-28 13:25:32"
+          "stock_updated": "2026-12-29 16:37:23"
         },
         {
           "skuid": "S0B246944E4EB1007",
@@ -559,11 +559,11 @@
           "name": "Celsius Kiwi Guava",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/171949904019511.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-27 10:44:22"
+          "stock_updated": "2026-12-29 14:51:29"
         },
         {
           "skuid": "S0B246944E5841006",
@@ -571,11 +571,11 @@
           "name": "Celsius Orange",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929064163545.jpg",
-          "stock": 2,
+          "stock": 1,
           "capacity": 6,
-          "fill_pct": 33,
+          "fill_pct": 17,
           "stock_warning": 0,
-          "stock_updated": "2026-12-28 16:50:53"
+          "stock_updated": "2026-12-29 12:33:41"
         },
         {
           "skuid": "S0B246944DEAE1000",
@@ -607,11 +607,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 26,
+          "stock": 22,
           "capacity": 31,
-          "fill_pct": 84,
+          "fill_pct": 71,
           "stock_warning": 0,
-          "stock_updated": "2026-12-27 15:38:41"
+          "stock_updated": "2026-12-29 12:27:23"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -715,11 +715,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 14,
+          "stock": 11,
           "capacity": 21,
-          "fill_pct": 67,
+          "fill_pct": 52,
           "stock_warning": 0,
-          "stock_updated": "2026-12-28 15:26:18"
+          "stock_updated": "2026-12-29 14:20:16"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -1605,11 +1605,11 @@
           "name": "Celsius Grape",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174721875268245.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-23 08:29:29"
+          "stock_updated": "2026-12-29 14:58:58"
         },
         {
           "skuid": "S0B246944E4EB1007",
@@ -1701,11 +1701,11 @@
           "name": "Gatorade Fruit Punch",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063790629.jpg",
-          "stock": 2,
+          "stock": 1,
           "capacity": 5,
-          "fill_pct": 40,
+          "fill_pct": 20,
           "stock_warning": 0,
-          "stock_updated": "2026-12-27 16:06:46"
+          "stock_updated": "2026-12-29 14:58:58"
         },
         {
           "skuid": "S0B246944E4141002",
@@ -1785,11 +1785,11 @@
           "name": "Kit Kat King Size",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176394279988812.png",
-          "stock": 9,
+          "stock": 8,
           "capacity": 10,
-          "fill_pct": 90,
+          "fill_pct": 80,
           "stock_warning": 0,
-          "stock_updated": "2026-12-23 07:55:00"
+          "stock_updated": "2026-12-29 11:48:35"
         },
         {
           "skuid": "S0B30B2FB4C961001",
@@ -2049,11 +2049,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 9,
+          "stock": 7,
           "capacity": 15,
-          "fill_pct": 60,
+          "fill_pct": 47,
           "stock_warning": 0,
-          "stock_updated": "2026-12-28 09:59:00"
+          "stock_updated": "2026-12-29 14:58:58"
         },
         {
           "skuid": "S0B30CDD73C721000",

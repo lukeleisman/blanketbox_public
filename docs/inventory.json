@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:53:11Z",
+  "updated": "2026-12-29T17:44:39Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -703,11 +703,11 @@
           "name": "MONSTER ENERGY ULTRA BLUE HAWAIIAN",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17463835125505.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-29 09:25:53"
         },
         {
           "skuid": "S0B246944DEFB1003",
@@ -1653,11 +1653,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 5,
+          "stock": 4,
           "capacity": 8,
-          "fill_pct": 62,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-24 18:44:10"
+          "stock_updated": "2026-12-29 10:45:36"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -1749,11 +1749,11 @@
           "name": "Jack Links BSC",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179666959418754.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 86,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-29 10:24:16"
         },
         {
           "skuid": "S0B2D90DF10651003",
@@ -1809,11 +1809,11 @@
           "name": "Liquid Death Energy Scary",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176616600069663.png",
-          "stock": 9,
+          "stock": 8,
           "capacity": 9,
-          "fill_pct": 100,
+          "fill_pct": 89,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-29 10:24:16"
         },
         {
           "skuid": "S0B246944E19E1000",
@@ -1989,11 +1989,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-26 11:19:15"
+          "stock_updated": "2026-12-29 10:45:36"
         },
         {
           "skuid": "S0B27699FEBCD1003",

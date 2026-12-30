@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:38:36Z",
+  "updated": "2026-12-30T11:35:30Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -66,11 +66,11 @@
           "name": "Boulder Canyon Classic Sea Salt",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176815729891954.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 6,
-          "fill_pct": 67,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-24 12:59:46"
+          "stock_updated": "2026-12-29 22:11:37"
         },
         {
           "skuid": "S0B26D8C6EAF31008",
@@ -354,11 +354,11 @@
           "name": "Skittles Original Candy",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594963942772.jpg",
-          "stock": 4,
+          "stock": 3,
           "capacity": 8,
-          "fill_pct": 50,
+          "fill_pct": 38,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 20:46:11"
+          "stock_updated": "2026-12-30 01:45:10"
         },
         {
           "skuid": "S0B2BE0D01EC7100A",
@@ -474,11 +474,11 @@
           "name": "Wild Berry Skittles",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174196255228456.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 4,
-          "fill_pct": 75,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-25 22:58:21"
+          "stock_updated": "2026-12-30 01:45:10"
         }
       ]
     },
@@ -751,11 +751,11 @@
           "name": "Oikos Protein Shake Chocolate 12 oz",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175796271645448.png",
-          "stock": 9,
+          "stock": 8,
           "capacity": 12,
-          "fill_pct": 75,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-26 10:04:58"
+          "stock_updated": "2026-12-29 22:59:29"
         },
         {
           "skuid": "S0B2F619342CA1009",
@@ -835,11 +835,11 @@
           "name": "Vita Coco Coconut Water Organic",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/mergoods/1650653929348.png",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-29 22:59:29"
         },
         {
           "skuid": "S0B2F6198ACBB1001",
@@ -871,11 +871,11 @@
           "name": "Voss Water",
           "price": 6.99,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177972712811977.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 8,
-          "fill_pct": 100,
+          "fill_pct": 88,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-29 22:57:39"
         },
         {
           "skuid": "S0B246944DECF100B",

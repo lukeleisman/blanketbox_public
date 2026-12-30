@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:35:30Z",
+  "updated": "2026-12-30T19:06:44Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -366,11 +366,11 @@
           "name": "Skittles Tropical",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175355854839065.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 3,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2026-12-30 12:10:57"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -607,11 +607,11 @@
           "name": "Diet Coke 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386674172.jpg",
-          "stock": 20,
+          "stock": 18,
           "capacity": 31,
-          "fill_pct": 65,
+          "fill_pct": 58,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 17:29:44"
+          "stock_updated": "2026-12-30 09:45:19"
         },
         {
           "skuid": "S0B2C85783CD31007",
@@ -751,11 +751,11 @@
           "name": "Oikos Protein Shake Chocolate 12 oz",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175796271645448.png",
-          "stock": 8,
+          "stock": 7,
           "capacity": 12,
-          "fill_pct": 67,
+          "fill_pct": 58,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 22:59:29"
+          "stock_updated": "2026-12-30 10:42:10"
         },
         {
           "skuid": "S0B2F619342CA1009",
@@ -1989,11 +1989,11 @@
           "name": "REESE'S Peanut Butter 2 Cups",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/051DFD41882B8010.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 6,
-          "fill_pct": 67,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 10:45:36"
+          "stock_updated": "2026-12-30 12:07:33"
         },
         {
           "skuid": "S0B27699FEBCD1003",
@@ -2049,11 +2049,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 15,
-          "fill_pct": 47,
+          "fill_pct": 40,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 14:58:58"
+          "stock_updated": "2026-12-30 12:07:33"
         },
         {
           "skuid": "S0B30CDD73C721000",

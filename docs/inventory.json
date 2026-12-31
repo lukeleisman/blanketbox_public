@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:43:33Z",
+  "updated": "2026-12-31T16:00:43Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -354,11 +354,11 @@
           "name": "Skittles Original Candy",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594963942772.jpg",
-          "stock": 3,
+          "stock": 2,
           "capacity": 8,
-          "fill_pct": 38,
+          "fill_pct": 25,
           "stock_warning": 0,
-          "stock_updated": "2026-12-30 01:45:10"
+          "stock_updated": "2026-12-31 03:04:17"
         },
         {
           "skuid": "S0B2BE0D01EC7100A",
@@ -474,11 +474,11 @@
           "name": "Wild Berry Skittles",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174196255228456.png",
-          "stock": 2,
+          "stock": 1,
           "capacity": 4,
-          "fill_pct": 50,
+          "fill_pct": 25,
           "stock_warning": 0,
-          "stock_updated": "2026-12-30 01:45:10"
+          "stock_updated": "2026-12-31 03:04:17"
         }
       ]
     },

@@ -8545,3 +8545,7 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-31T00:34:39Z,129111,philly,Philly TrueCooler II,S0B246944E4051007,052000324815,Gatorade_Cool_Blue,3.27,4,3,-1
 2026-12-31T00:34:39Z,129111,philly,Philly TrueCooler II,S0B2C6BE9F76D100A,2410012261,Cheez-It 1.5 oz,2.67,9,7,-2
 2026-12-31T00:34:39Z,15520,mckinley,mHUBPrototypingShop,S0B325646335C100C,F0B325646335C100A,Weller Soldering Kit,56.0,2,1,-1
+2026-12-31T07:43:33Z,15519,doylestown,333 North Broad Ambient,S0B273E97D6C2100B,F0B273E97D6C21009,Sour Patch Kids Watermelon,2.67,16,14,-2
+2026-12-31T07:43:33Z,16214,doylestown,333 North Broad Cooler,S0B2D0552D8121008,8939200091,Celsius Grape,3.57,1,0,-1
+2026-12-31T07:43:33Z,16214,doylestown,333 North Broad Cooler,S0B246944E4141002,052000328684,Gatorade Lemon Lime,3.27,5,4,-1
+2026-12-31T07:43:33Z,16213,haven,TheHaven#2-cooler,S0B27699FEE4D1004,078000001143,12oz Canada Dry ginger ale,2.67,6,5,-1

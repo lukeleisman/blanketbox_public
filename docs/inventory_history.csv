@@ -8551,3 +8551,12 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2026-12-31T07:43:33Z,16213,haven,TheHaven#2-cooler,S0B27699FEE4D1004,078000001143,12oz Canada Dry ginger ale,2.67,6,5,-1
 2026-12-31T16:00:43Z,15519,doylestown,333 North Broad Ambient,S0B246944E3C2100B,040000001607,Skittles Original Candy,2.67,3,2,-1
 2026-12-31T16:00:43Z,15519,doylestown,333 North Broad Ambient,S0B27699FEBC61004,040000001621,Wild Berry Skittles,2.67,2,1,-1
+2026-12-31T22:02:21Z,15519,doylestown,333 North Broad Ambient,S0B26862C16061008,850397004217,That’s It 1 Apple 12 Strawberries,2.5,12,11,-1
+2026-12-31T22:02:21Z,15519,doylestown,333 North Broad Ambient,S0B2D1141B78F1003,850004554692,IQ Bar Chocolate Mint Chip,2.75,3,2,-1
+2026-12-31T22:02:21Z,15519,doylestown,333 North Broad Ambient,S0C329F6935E01003,0028400010436,Miss Vickie’s,2.67,4,3,-1
+2026-12-31T22:02:21Z,16214,doylestown,333 North Broad Cooler,S0B246944DEFB1003,070847012474,Monster Energy Zerosugar,4.37,11,9,-2
+2026-12-31T22:02:21Z,16214,doylestown,333 North Broad Cooler,S0B246944DEAE1000,04963406,Coca-Cola 12oz can,2.67,14,13,-1
+2026-12-31T22:02:21Z,16214,doylestown,333 North Broad Cooler,S0B246944E4EB1007,889392010145,Celsius Kiwi Guava,3.57,4,3,-1
+2026-12-31T22:02:21Z,16214,doylestown,333 North Broad Cooler,S0B246944E4B51008,012000813313,Starbucks_Frappuccino_Vanilla,3.77,3,2,-1
+2026-12-31T22:02:21Z,16214,doylestown,333 North Broad Cooler,S0B246944DECF100B,786162150004,XXX Acai-Blueberry-Pomegranate 20 Oz Bottle,3.27,6,5,-1
+2026-12-31T22:02:21Z,16213,haven,TheHaven#2-cooler,S0B27699FEA161007,024100123223,Cheez It Original,2.67,7,5,-2

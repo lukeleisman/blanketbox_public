@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:00:43Z",
+  "updated": "2026-12-31T22:02:21Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -162,11 +162,11 @@
           "name": "IQ Bar Chocolate Mint Chip",
           "price": 2.75,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17633311766684.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 4,
-          "fill_pct": 75,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-25 15:00:28"
+          "stock_updated": "2026-12-31 12:14:49"
         },
         {
           "skuid": "S0B2D11E008E11008",
@@ -234,11 +234,11 @@
           "name": "Miss Vickie\u2019s",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176004417678355.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 5,
-          "fill_pct": 80,
+          "fill_pct": 60,
           "stock_warning": 0,
-          "stock_updated": "2026-12-25 18:11:21"
+          "stock_updated": "2026-12-31 12:14:49"
         },
         {
           "skuid": "S0B329F675F331005",
@@ -462,11 +462,11 @@
           "name": "That\u2019s It 1 Apple 12 Strawberries",
           "price": 2.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174594619337174.png",
-          "stock": 12,
+          "stock": 11,
           "capacity": 13,
-          "fill_pct": 92,
+          "fill_pct": 85,
           "stock_warning": 0,
-          "stock_updated": "2026-12-26 15:57:40"
+          "stock_updated": "2026-12-31 12:14:49"
         },
         {
           "skuid": "S0B27699FEBC61004",
@@ -559,11 +559,11 @@
           "name": "Celsius Kiwi Guava",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/171949904019511.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 6,
-          "fill_pct": 67,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 14:51:29"
+          "stock_updated": "2026-12-31 11:02:31"
         },
         {
           "skuid": "S0B246944E5841006",
@@ -583,11 +583,11 @@
           "name": "Coca-Cola 12oz can",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000013/goods/000013/mergoods/1584386622582.jpg",
-          "stock": 14,
+          "stock": 13,
           "capacity": 18,
-          "fill_pct": 78,
+          "fill_pct": 72,
           "stock_warning": 0,
-          "stock_updated": "2026-12-28 18:18:05"
+          "stock_updated": "2026-12-31 11:07:58"
         },
         {
           "skuid": "S0B246944E9A41003",
@@ -715,11 +715,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 11,
+          "stock": 9,
           "capacity": 21,
-          "fill_pct": 52,
+          "fill_pct": 43,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 14:20:16"
+          "stock_updated": "2026-12-31 13:18:07"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -811,11 +811,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 3.77,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 3,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-31 10:33:30"
         },
         {
           "skuid": "S0B2FED291FB81003",
@@ -883,11 +883,11 @@
           "name": "XXX Acai-Blueberry-Pomegranate 20 Oz Bottle",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000021/goods/000021/mergoods/1593545699367.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 20:10:24"
+          "stock_updated": "2026-12-31 10:33:30"
         },
         {
           "skuid": "S0B320432FF5C1009",
@@ -1629,11 +1629,11 @@
           "name": "Cheez It Original",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/173254819896872.png",
-          "stock": 7,
+          "stock": 5,
           "capacity": 7,
-          "fill_pct": 100,
+          "fill_pct": 71,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2026-12-31 11:22:05"
         },
         {
           "skuid": "S0D32558315051001",

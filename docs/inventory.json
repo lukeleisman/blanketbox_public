@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:39:52Z",
+  "updated": "2027-01-01T19:30:04Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -739,11 +739,11 @@
           "name": "Monster Zero Sugar Guava",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473811426492.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 7,
-          "fill_pct": 57,
+          "fill_pct": 43,
           "stock_warning": 0,
-          "stock_updated": "2026-12-25 07:34:45"
+          "stock_updated": "2027-01-01 08:48:59"
         },
         {
           "skuid": "S0B300263EBDF1004",
@@ -787,11 +787,11 @@
           "name": "Powerade Zero Mixed Berry 20floz",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176048132401919.png",
-          "stock": 6,
+          "stock": 4,
           "capacity": 7,
-          "fill_pct": 86,
+          "fill_pct": 57,
           "stock_warning": 0,
-          "stock_updated": "2026-12-23 19:06:41"
+          "stock_updated": "2027-01-01 10:27:36"
         },
         {
           "skuid": "S0B31C557D3141005",
@@ -1725,11 +1725,11 @@
           "name": "Gatorade_Cool_Blue",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063766829.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 00:52:43"
+          "stock_updated": "2027-01-01 09:46:30"
         },
         {
           "skuid": "S0B2FE7209DA61003",
@@ -1881,11 +1881,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 7,
+          "stock": 6,
           "capacity": 8,
-          "fill_pct": 88,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-28 09:59:00"
+          "stock_updated": "2027-01-01 09:46:30"
         },
         {
           "skuid": "S0B27699FED6C1005",

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:54:17Z",
+  "updated": "2027-01-02T07:32:28Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -667,11 +667,11 @@
           "name": "Gatorade Lemon Lime",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929063805330.jpg",
-          "stock": 4,
+          "stock": 3,
           "capacity": 8,
-          "fill_pct": 50,
+          "fill_pct": 38,
           "stock_warning": 0,
-          "stock_updated": "2026-12-30 22:29:06"
+          "stock_updated": "2027-01-02 01:22:59"
         },
         {
           "skuid": "S0B246944E4051007",
@@ -751,11 +751,11 @@
           "name": "Oikos Protein Shake Chocolate 12 oz",
           "price": 5.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175796271645448.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 12,
-          "fill_pct": 58,
+          "fill_pct": 50,
           "stock_warning": 0,
-          "stock_updated": "2026-12-30 10:42:10"
+          "stock_updated": "2027-01-02 00:47:11"
         },
         {
           "skuid": "S0B2F619342CA1009",
@@ -835,11 +835,11 @@
           "name": "Vita Coco Coconut Water Organic",
           "price": 3.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/mergoods/1650653929348.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 22:59:29"
+          "stock_updated": "2027-01-02 00:47:11"
         },
         {
           "skuid": "S0B2F6198ACBB1001",

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:30:04Z",
+  "updated": "2027-01-02T00:54:17Z",
   "machines": [
     {
       "freezer_id": "15519",
@@ -114,11 +114,11 @@
           "name": "Cliff  Chocolate Chip Protein Bar",
           "price": 3.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/17674936233687.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-28 11:32:44"
+          "stock_updated": "2027-01-01 14:15:38"
         },
         {
           "skuid": "S0B3053127F821006",
@@ -186,11 +186,11 @@
           "name": "JACK LINKS TERIYAKI BEEF STEAK",
           "price": 5.0,
           "image": "https://image-us.sandstar.com/images/goods/000008/goods/000008/mergoods/1590023341331.jpg",
-          "stock": 6,
+          "stock": 5,
           "capacity": 6,
-          "fill_pct": 100,
+          "fill_pct": 83,
           "stock_warning": 0,
-          "stock_updated": "2026-12-21 21:34:17"
+          "stock_updated": "2027-01-01 14:15:38"
         },
         {
           "skuid": "S0B30B38D5A5B1002",
@@ -489,8 +489,8 @@
       "machine_name": "333 North Broad Cooler",
       "address": "333 N Broad St, Doylestown, PA 18901",
       "total_skus": 34,
-      "in_stock": 30,
-      "out_of_stock": 4,
+      "in_stock": 28,
+      "out_of_stock": 6,
       "low_stock": 0,
       "products": [
         {
@@ -499,11 +499,11 @@
           "name": "12oz Canada Dry ginger ale",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473758801395.png",
-          "stock": 2,
+          "stock": 0,
           "capacity": 17,
-          "fill_pct": 12,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-28 01:21:05"
+          "stock_updated": "2027-01-01 18:38:12"
         },
         {
           "skuid": "S0B2EB7FF1C0F1007",
@@ -571,11 +571,11 @@
           "name": "Celsius Orange",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000346/goods/000346/platgoods/173929064163545.jpg",
-          "stock": 1,
+          "stock": 0,
           "capacity": 6,
-          "fill_pct": 17,
+          "fill_pct": 0,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 12:33:41"
+          "stock_updated": "2027-01-01 18:38:12"
         },
         {
           "skuid": "S0B246944DEAE1000",
@@ -715,11 +715,11 @@
           "name": "Monster Energy Zerosugar",
           "price": 4.37,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594703703341.jpg",
-          "stock": 9,
+          "stock": 7,
           "capacity": 21,
-          "fill_pct": 43,
+          "fill_pct": 33,
           "stock_warning": 0,
-          "stock_updated": "2026-12-31 13:18:07"
+          "stock_updated": "2027-01-01 16:10:58"
         },
         {
           "skuid": "S0B30F22A91B21006",
@@ -871,11 +871,11 @@
           "name": "Voss Water",
           "price": 6.99,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/177972712811977.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 8,
-          "fill_pct": 88,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-29 22:57:39"
+          "stock_updated": "2027-01-01 18:33:45"
         },
         {
           "skuid": "S0B246944DECF100B",
@@ -968,11 +968,11 @@
           "name": "Buldak Spicy Ramen",
           "price": 6.0,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176703148096672.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 6,
-          "fill_pct": 83,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-31 19:19:01"
+          "stock_updated": "2027-01-01 14:14:40"
         },
         {
           "skuid": "S0B26D8C6EAF31008",
@@ -1184,11 +1184,11 @@
           "name": "Kim Nori Seaweed",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/178965721524086.png",
-          "stock": 3,
+          "stock": 1,
           "capacity": 5,
-          "fill_pct": 60,
+          "fill_pct": 20,
           "stock_warning": 0,
-          "stock_updated": "2026-12-26 20:51:01"
+          "stock_updated": "2027-01-01 14:14:40"
         },
         {
           "skuid": "S0B246944E64D1000",
@@ -1232,11 +1232,11 @@
           "name": "Lunchables",
           "price": 4.5,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/179666975823357.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 3,
-          "fill_pct": 100,
+          "fill_pct": 67,
           "stock_warning": 0,
-          "stock_updated": "2026-12-22 16:34:34"
+          "stock_updated": "2027-01-01 14:14:40"
         },
         {
           "skuid": "S0B329F675F331005",
@@ -1448,11 +1448,11 @@
           "name": "Starburst original",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/175337864986311.png",
-          "stock": 4,
+          "stock": 3,
           "capacity": 5,
-          "fill_pct": 80,
+          "fill_pct": 60,
           "stock_warning": 0,
-          "stock_updated": "2026-12-26 20:51:01"
+          "stock_updated": "2027-01-01 14:14:40"
         },
         {
           "skuid": "S0B30CDD73C721000",
@@ -1484,11 +1484,11 @@
           "name": "Vita coconut water",
           "price": 3.57,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/176913044023980.png",
-          "stock": 7,
+          "stock": 6,
           "capacity": 8,
-          "fill_pct": 88,
+          "fill_pct": 75,
           "stock_warning": 0,
-          "stock_updated": "2026-12-31 20:04:51"
+          "stock_updated": "2027-01-01 17:30:28"
         },
         {
           "skuid": "S0B2F619785511007",
@@ -1521,11 +1521,11 @@
           "name": "12oz Canada Dry ginger ale",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/174473758801395.png",
-          "stock": 3,
+          "stock": 2,
           "capacity": 7,
-          "fill_pct": 43,
+          "fill_pct": 29,
           "stock_warning": 0,
-          "stock_updated": "2026-12-31 19:20:51"
+          "stock_updated": "2027-01-01 18:19:40"
         },
         {
           "skuid": "S0B2740EB95E01006",
@@ -1821,11 +1821,11 @@
           "name": "M&M'S, Peanut Milk Chocolate Candy",
           "price": 2.67,
           "image": "https://image-us.sandstar.com/images/goods/000022/goods/000022/mergoods/1594964102564.jpg",
-          "stock": 2,
+          "stock": 1,
           "capacity": 6,
-          "fill_pct": 33,
+          "fill_pct": 17,
           "stock_warning": 0,
-          "stock_updated": "2026-12-31 18:38:05"
+          "stock_updated": "2027-01-01 18:19:40"
         },
         {
           "skuid": "S0B32A0291D171003",
@@ -2049,11 +2049,11 @@
           "name": "Starbucks_Frappuccino_Vanilla",
           "price": 4.27,
           "image": "https://image-us.sandstar.com/images/goods/000001/goods/000001/platgoods/172433844807026.png",
-          "stock": 5,
+          "stock": 4,
           "capacity": 15,
-          "fill_pct": 33,
+          "fill_pct": 27,
           "stock_warning": 0,
-          "stock_updated": "2026-12-31 19:20:51"
+          "stock_updated": "2027-01-01 18:19:40"
         },
         {
           "skuid": "S0B30CDD73C721000",

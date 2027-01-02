@@ -8597,3 +8597,7 @@ timestamp,freezer_id,location_id,machine_name,skuid,barcode,name,price,old_stock
 2027-01-02T07:32:28Z,16214,doylestown,333 North Broad Cooler,S0B246944E7B61003,898999011011,Vita Coco Coconut Water Organic,3.27,5,4,-1
 2027-01-02T07:32:28Z,16214,doylestown,333 North Broad Cooler,S0B300263EBDF1004,0036632024275,Oikos Protein Shake Chocolate 12 oz,5.27,7,6,-1
 2027-01-02T07:32:28Z,16214,doylestown,333 North Broad Cooler,S0B246944E4141002,052000328684,Gatorade Lemon Lime,3.27,4,3,-1
+2027-01-02T15:07:52Z,15519,doylestown,333 North Broad Ambient,S0B246944E3C2100B,040000001607,Skittles Original Candy,2.67,2,1,-1
+2027-01-02T15:07:52Z,15519,doylestown,333 North Broad Ambient,S0B27699FEBC61004,040000001621,Wild Berry Skittles,2.67,1,0,-1
+2027-01-02T15:07:52Z,15519,doylestown,333 North Broad Ambient,S0B2C6BE9F76D100A,2410012261,Cheez-It 1.5 oz,2.67,9,7,-2
+2027-01-02T15:07:52Z,15519,doylestown,333 North Broad Ambient,S0B2BAC9D24491002,F0B2BAC9D24491000,Pop Secret popcorn,2.0,5,4,-1
